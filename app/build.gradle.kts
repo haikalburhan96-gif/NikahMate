@@ -21,7 +21,7 @@ android {
         minSdk = 23
         targetSdk = 35
         versionCode = 20
-        versionName = "1.0.2"
+        versionName = "1.0.1"
     }
 
     // Release signing: the key comes from environment variables set by GitHub Actions
