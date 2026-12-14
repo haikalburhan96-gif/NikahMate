@@ -6,13 +6,15 @@
 
 <p align="center">
   <b>Rancang hari bahagia, tanpa pening kepala.</b><br>
-  A free wedding planner for brides and grooms in Malaysia.
+  A free wedding planner for brides and grooms in Malaysia.<br>
+  <b>Android sahaja · Android only</b>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Download the latest APK" src="https://img.shields.io/badge/Download-APK-2f5a46?style=for-the-badge&logo=android&logoColor=white"></a>
   <img alt="Free, no ads" src="https://img.shields.io/badge/Free-No%20ads-c9a668?style=for-the-badge">
   <img alt="No permissions" src="https://img.shields.io/badge/Permissions-None-7a3f52?style=for-the-badge">
+  <img alt="Android only" src="https://img.shields.io/badge/Android%206.0%2B-only-3ddc84?style=for-the-badge&logo=android&logoColor=white">
 </p>
 
 <p align="center">
@@ -23,7 +25,7 @@
 
 ## Apa itu NikahMate?
 
-NikahMate ialah aplikasi Android **percuma** untuk bakal pengantin merancang majlis: bajet, persiapan, e-Kad dan kiraan detik, semua dalam satu tempat. Tiada iklan, tiada akaun, dan semua data kekal dalam telefon anda.
+NikahMate ialah aplikasi **Android** **percuma** untuk bakal pengantin merancang majlis: bajet, persiapan, e-Kad dan kiraan detik, semua dalam satu tempat. Tiada iklan, tiada akaun, dan semua data kekal dalam telefon anda.
 
 *NikahMate is a **free** Android app that helps couples in Malaysia plan their wedding: budget, preparation checklist, digital e-Kad and countdown, all in one place. No ads, no account, and your data stays on your phone.*
 
@@ -60,7 +62,9 @@ NikahMate ialah aplikasi Android **percuma** untuk bakal pengantin merancang maj
 3. Open the file. If Android asks, allow **Install unknown apps** for your browser.
 4. Tap **Install**. Future versions install over the old one and keep your data.
 
-Requires Android 6.0 or newer.
+> 📱 **Android sahaja.** NikahMate belum ada untuk iPhone/iPad. Fail APK tidak boleh dipasang pada iPhone.
+>
+> **Android only.** NikahMate isn't available for iPhone or iPad yet, and the APK can't be installed on an iPhone. Requires Android 6.0 or newer.
 
 ## Keselamatan · Safety
 
