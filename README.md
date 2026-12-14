@@ -8,28 +8,6 @@
 - The public version number starts again at 1.0.0. The 1.x–2.x notes below are development history before release.
 - The internal versionCode carries on at 19, so it still installs as an update over the test builds already on your phones.
 
-## Publishing on GitHub Releases
-Release builds are signed with your own permanent key. Keep the same key forever: Android only installs an update if it is signed with the same key, so losing it means users must uninstall (and lose their data) to get new versions.
-
-**One-time setup**
-1. Create the key (Android Studio includes `keytool`). Run this and choose a strong password:
-   `keytool -genkeypair -v -keystore nikahmate-release.jks -alias nikahmate -keyalg RSA -keysize 4096 -validity 10000`
-2. Back up `nikahmate-release.jks` and its password somewhere safe (for example a password manager and a USB drive). Never put it in the repository.
-3. Turn the key into text:
-   - Windows PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("nikahmate-release.jks")) | Set-Clipboard`
-   - macOS: `base64 -i nikahmate-release.jks | pbcopy`
-   - Linux: `base64 -w0 nikahmate-release.jks`
-4. In the GitHub repository, open Settings › Secrets and variables › Actions and add 4 repository secrets:
-   `NM_KEYSTORE_BASE64` (the text from step 3), `NM_KEYSTORE_PASSWORD`, `NM_KEY_ALIAS` (`nikahmate`), `NM_KEY_PASSWORD` (same as the keystore password unless you chose a different one).
-5. Make the repository **public**, so anyone can download releases without a GitHub account.
-
-**Each release**
-1. Raise `versionCode` by 1 and set `versionName` (for example `1.0.1`) in `app/build.gradle.kts`, and update `RELEASE_NOTES.md`.
-2. Commit and push, then push a tag that matches the version: `git tag v1.0.1` then `git push origin v1.0.1`.
-3. GitHub Actions builds `NikahMate-v1.0.1.apk`, checks its signature, and publishes it with `SHA256SUMS.txt` on the Releases page. The download link for your posts is `https://github.com/<your-username>/<repo>/releases/latest`.
-
-Normal pushes to `main` still build a test APK (`NikahMate-v…-debug.apk`) under the workflow run's Artifacts. That one is for your own testing only, so don't share it.
-
 ## What's new in v1.5.2
 - Fixed Android 15 edge-to-edge layout so the app header clears the status bar and notification icons.
 - Applied safe-area insets for status bar, navigation bar and display cutouts.
