@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#f7f6ef">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#f7f6ef">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="NikahMate">
 <title>NikahMate</title>
 <style>
 @font-face{font-family:"NM Script";src:url(fonts/great-vibes-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -396,6 +397,9 @@ body[data-theme="dark"] .bank-box{background:#22312a;border-color:#4a5e52}
 body[data-theme="dark"] .dedication .ded-line span{color:#f0c3c9}
 body[data-theme="dark"] .donate-btn{background:#2a2626;border-color:#5a4648;color:#f0c3c9}
 .dedication .ded-bank{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;font-style:normal!important;line-height:1.4!important;margin:7px 0 0!important;font-size:11.5px!important;color:var(--muted);letter-spacing:.3px;font-variant-numeric:tabular-nums}
+
+/* iPhone / web version */
+html.pwa body{padding-top:env(safe-area-inset-top)}.ios-install{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:15;display:flex;gap:10px;align-items:center;padding:11px 12px;border-radius:14px;background:#355e4b;color:#fff;font-size:12px;line-height:1.4;box-shadow:0 8px 24px rgba(0,0,0,.2)}.ios-install b{font-weight:800}.ios-install button{flex:0 0 auto;border:0;background:rgba(255,255,255,.18);color:#fff;border-radius:50%;width:28px;height:28px;font-size:15px}
 </style><style id="guideCss">
 .g-note{font-size:11.5px;line-height:1.55;color:var(--muted);margin:0}
 .g-prog{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700}
@@ -2001,4 +2005,7 @@ document.addEventListener('focusout',e=>{const t=e.target;if(!t||t.tagName!=='IN
 
 /* keep a focused field visible above the on-screen keyboard */
 (function(){let t=null;const show=n=>{if(!n||!n.matches||!n.matches('input:not([type=checkbox]):not([type=radio]),textarea,select'))return;clearTimeout(t);t=setTimeout(()=>{try{n.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){n.scrollIntoView()}},320)};document.addEventListener('focusin',e=>show(e.target));window.addEventListener('resize',()=>show(document.activeElement))})();
+
+/* iPhone / web version: offline support and Add to Home Screen hint */
+(function(){if(window.AndroidBridge)return;const standalone=navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(standalone)document.documentElement.classList.add('pwa');if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);let seen=false;try{seen=localStorage.getItem('nmIosHint')==='1'}catch(e){}if(!ios||standalone||seen)return;const d=document.createElement('div');d.className='ios-install';d.setAttribute('data-notr','');d.innerHTML='<div>'+L('To install NikahMate, tap <b>Share</b> ⬆️ in Safari, then <b>Add to Home Screen</b>.','Untuk pasang NikahMate, tekan <b>Kongsi</b> ⬆️ di Safari, kemudian <b>Tambah ke Skrin Utama</b>.')+'</div><button type="button" aria-label="Close">✕</button>';d.querySelector('button').onclick=()=>{d.remove();try{localStorage.setItem('nmIosHint','1')}catch(e){}};setTimeout(()=>document.body.appendChild(d),1200)})();
 </script></body></html>
