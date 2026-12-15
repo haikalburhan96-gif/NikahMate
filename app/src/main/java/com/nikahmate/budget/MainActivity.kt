@@ -90,7 +90,9 @@ class MainActivity : Activity() {
                 left = safeInsets.left
                 top = safeInsets.top
                 right = safeInsets.right
-                bottom = safeInsets.bottom
+                // When the keyboard is open, lift the app above it so fields stay visible.
+                val imeBottom = insets.getInsets(WindowInsets.Type.ime()).bottom
+                bottom = maxOf(safeInsets.bottom, imeBottom)
             } else {
                 @Suppress("DEPRECATION")
                 run {
