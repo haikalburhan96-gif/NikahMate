@@ -1,6 +1,6 @@
 ## NikahMate v1.0.7 🤍
 
-**Baharu / New:** "Tetapkan semula semua data" kini memadam semua data dalam telefon, termasuk nama pengantin, perancang, e-Kad, log perubahan dan pautan pasangan. Butang Nyahpaut dan Tetapkan semula kini berfungsi di iPhone. / "Reset all data" now wipes everything on the phone, including the bride and groom names, planner, e-Kad, change log and couple link. The Unlink and Reset buttons now work on iPhone.
+**Baharu / New:** "Tetapkan semula semua data" kini memadam semua data dalam telefon, termasuk nama pengantin, perancang, e-Kad, log perubahan dan pautan pasangan. Butang Nyahpaut dan Tetapkan semula kini berfungsi di iPhone. Versi web kini sesuai untuk telefon Android: butang kembali berfungsi, Chrome menawarkan untuk memasang aplikasi, dan Hantar kemas kini berfungsi di Chrome. Baharu: Sandarkan dan Pulihkan data dalam Tetapan, untuk bertukar telefon atau berpindah antara aplikasi Android dan aplikasi web. / "Reset all data" now wipes everything on the phone, including the bride and groom names, planner, e-Kad, change log and couple link. The Unlink and Reset buttons now work on iPhone. The web version now also suits Android phones: the back button works, Chrome offers to install the app, and Send update works in Chrome. New: Back up and Restore in Settings, for changing phones or moving between the Android app and the web app.
 
 **Bahasa Melayu**
 
