@@ -1,6 +1,6 @@
-## NikahMate v1.0.6 🤍
+## NikahMate v1.0.7 🤍
 
-**Baharu / New:** Skrin kiraan detik kini lebih kemas, hanya nombor kiraan detik dipaparkan. Pilih reka bentuk gambar apabila anda tekan "Kongsi sebagai gambar". / The countdown screen is now cleaner and shows only the countdown numbers. Pick a picture design when you tap "Share as image". Menu bawah kini disusun semula, dan papan kekunci tidak lagi menutup ruang untuk menaip. / The bottom menu is reordered, and the keyboard no longer covers the field you are typing in.
+**Baharu / New:** "Tetapkan semula semua data" kini memadam semua data dalam telefon, termasuk nama pengantin, perancang, e-Kad, log perubahan dan pautan pasangan. Butang Nyahpaut dan Tetapkan semula kini berfungsi di iPhone. / "Reset all data" now wipes everything on the phone, including the bride and groom names, planner, e-Kad, change log and couple link. The Unlink and Reset buttons now work on iPhone.
 
 **Bahasa Melayu**
 
@@ -14,7 +14,7 @@ Aplikasi perancang perkahwinan percuma untuk bakal pengantin di Malaysia.
 
 Percuma, tanpa iklan, tanpa akaun. Semua data disimpan dalam telefon anda sahaja.
 
-**Cara pasang:** muat turun `NikahMate-v1.0.6.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
+**Cara pasang:** muat turun `NikahMate-v1.0.7.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
 
 **Keselamatan:** NikahMate **tidak meminta sebarang kebenaran (permission)**: tiada akses SMS, kenalan, lokasi atau internet. Jika anda menerima APK "NikahMate" melalui WhatsApp daripada orang yang tidak dikenali, jangan pasang. Muat turun hanya dari halaman ini.
 
@@ -26,7 +26,7 @@ A free wedding planner for brides and grooms in Malaysia: budget tracking, a 105
 
 Free, no ads, no account. All data stays on your phone.
 
-**Install:** download `NikahMate-v1.0.6.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
+**Install:** download `NikahMate-v1.0.7.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
 
 **Safety:** NikahMate asks for **no permissions at all**: no SMS, contacts, location or internet access. If someone you don't know sends you a "NikahMate" APK on WhatsApp, don't install it. Only download it from this page.
 

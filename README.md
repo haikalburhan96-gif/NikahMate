@@ -1,6 +1,6 @@
 # NikahMate
 
-## Version 1.0.6
+## Version 1.0.7
 - The countdown card now shows only the countdown numbers. The design picture picker opens in a small popup when you tap "Share as image".
 - Bottom menu order is now Home, Finance, Budget, Toolkit, Reports, Settings.
 - The keyboard no longer covers the field you are typing in (for example in Quick update). After you pick an item in Quick update, the list hides and the input fields move to the top; tap "‹ Change item" to pick another.
