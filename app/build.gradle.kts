@@ -20,8 +20,8 @@ android {
         applicationId = "com.nikahmate.budget"
         minSdk = 23
         targetSdk = 35
-        versionCode = 26
-        versionName = "1.0.7"
+        versionCode = 27
+        versionName = "1.0.8"
     }
 
     // Release signing: the key comes from environment variables set by GitHub Actions

@@ -1,4 +1,6 @@
-## NikahMate v1.0.7 🤍
+## NikahMate v1.0.8 🤍
+
+**Baharu / New:** Versi web (iPhone) kini mengira bilangan pengguna secara tanpa nama menggunakan GoatCounter, tanpa kuki dan tanpa data peribadi. Tiada nama atau data bajet dihantar. Aplikasi Android (APK) tidak berubah dan masih tidak memerlukan akses internet. / The web (iPhone) version now counts users anonymously with GoatCounter, with no cookies and no personal data. No names or budget data are sent. The Android app (APK) is unchanged and still needs no internet access.
 
 **Baharu / New:** "Tetapkan semula semua data" kini memadam semua data dalam telefon, termasuk nama pengantin, perancang, e-Kad, log perubahan dan pautan pasangan. Butang Nyahpaut dan Tetapkan semula kini berfungsi di iPhone. Versi web kini sesuai untuk telefon Android: butang kembali berfungsi, Chrome menawarkan untuk memasang aplikasi, dan Hantar kemas kini berfungsi di Chrome. Baharu: Sandarkan dan Pulihkan data dalam Tetapan, untuk bertukar telefon atau berpindah antara aplikasi Android dan aplikasi web. / "Reset all data" now wipes everything on the phone, including the bride and groom names, planner, e-Kad, change log and couple link. The Unlink and Reset buttons now work on iPhone. The web version now also suits Android phones: the back button works, Chrome offers to install the app, and Send update works in Chrome. New: Back up and Restore in Settings, for changing phones or moving between the Android app and the web app.
 
@@ -14,7 +16,7 @@ Aplikasi perancang perkahwinan percuma untuk bakal pengantin di Malaysia.
 
 Percuma, tanpa iklan, tanpa akaun. Semua data disimpan dalam telefon anda sahaja.
 
-**Cara pasang:** muat turun `NikahMate-v1.0.7.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
+**Cara pasang:** muat turun `NikahMate-v1.0.8.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
 
 **Keselamatan:** NikahMate **tidak meminta sebarang kebenaran (permission)**: tiada akses SMS, kenalan, lokasi atau internet. Jika anda menerima APK "NikahMate" melalui WhatsApp daripada orang yang tidak dikenali, jangan pasang. Muat turun hanya dari halaman ini.
 
@@ -26,7 +28,7 @@ A free wedding planner for brides and grooms in Malaysia: budget tracking, a 105
 
 Free, no ads, no account. All data stays on your phone.
 
-**Install:** download `NikahMate-v1.0.7.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
+**Install:** download `NikahMate-v1.0.8.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
 
 **Safety:** NikahMate asks for **no permissions at all**: no SMS, contacts, location or internet access. If someone you don't know sends you a "NikahMate" APK on WhatsApp, don't install it. Only download it from this page.
 
