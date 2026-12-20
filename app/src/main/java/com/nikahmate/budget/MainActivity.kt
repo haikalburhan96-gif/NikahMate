@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import android.view.WindowInsets
 import android.widget.FrameLayout
 import android.webkit.JavascriptInterface
+import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebView
 import android.webkit.WebViewClient
@@ -31,9 +32,11 @@ class MainActivity : Activity() {
     private lateinit var rootView: FrameLayout
     private var pageReady = false
     private var pendingSyncText: String? = null
+    private var photoCallback: ValueCallback<Array<Uri>>? = null
 
     companion object {
         private const val REQUEST_PICK_SYNC = 4107
+        private const val REQUEST_PICK_PHOTO = 4108
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -67,7 +70,31 @@ class MainActivity : Activity() {
                 deliverPendingSync()
             }
         }
-        webView.webChromeClient = WebChromeClient()
+        webView.webChromeClient = object : WebChromeClient() {
+            // Lets <input type="file" accept="image/*"> open the gallery (used for hantaran tray photos).
+            // ACTION_GET_CONTENT needs no storage or camera permission.
+            override fun onShowFileChooser(
+                view: WebView?,
+                filePathCallback: ValueCallback<Array<Uri>>?,
+                fileChooserParams: FileChooserParams?
+            ): Boolean {
+                photoCallback?.onReceiveValue(null)
+                photoCallback = filePathCallback
+                return try {
+                    val pick = Intent(Intent.ACTION_GET_CONTENT).apply {
+                        addCategory(Intent.CATEGORY_OPENABLE)
+                        type = "image/*"
+                    }
+                    @Suppress("DEPRECATION")
+                    startActivityForResult(Intent.createChooser(pick, "Choose a photo"), REQUEST_PICK_PHOTO)
+                    true
+                } catch (e: Exception) {
+                    photoCallback = null
+                    Toast.makeText(this@MainActivity, "No photo picker available", Toast.LENGTH_LONG).show()
+                    false
+                }
+            }
+        }
         webView.addJavascriptInterface(AndroidBridge(), "AndroidBridge")
         root.addView(
             webView,
@@ -164,6 +191,12 @@ class MainActivity : Activity() {
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == REQUEST_PICK_PHOTO) {
+            val uri = if (resultCode == RESULT_OK) data?.data else null
+            photoCallback?.onReceiveValue(if (uri != null) arrayOf(uri) else null)
+            photoCallback = null
+            return
+        }
         if (requestCode == REQUEST_PICK_SYNC && resultCode == RESULT_OK) {
             val uri = data?.data ?: return
             try {
