@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.13
+- Removed swipe-to-open for the side panel, because it still clashed with the phone's swipe-back gesture on iPhone and Android. Open the panel with the ☰ button at the top left. Tap outside the panel or press back to close it. Swipe-back now always goes back.
+
 ## Version 1.0.12
 - Fixed: swiping to open the side panel clashed with Android's swipe-back gesture. The left edge strip now belongs only to Android's back gesture. To open the panel, start the swipe a little further in. If both still register at once, only the panel opens and the app does not go back.
 
