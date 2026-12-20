@@ -1,5 +1,9 @@
 # NikahMate
 
+## Version 1.0.11
+- Swipe right to open the side panel, and swipe left to close it. Start the swipe in the left part of the screen, not at the very edge, because Android uses the edge for its own back gesture. Swipes on rows that swipe to delete and on sideways-scrolling strips still work as before.
+- Settings › About no longer shows "Malaysia-first wedding planning app".
+
 ## Version 1.0.10
 - The bottom menu is now a side panel. Tap the ☰ button at the top left to open it. The bar at the top shows the section you are in. The Android back button closes the panel first.
 - Hantaran trays can now have a photo each. Tap a tray, then "Add a photo of the tray" to pick one from the gallery. Tap the photo in the list to see it full size. Photos are shrunk to 900 px so they take little space.
@@ -233,7 +237,6 @@ Storage keys: `nmBudget` (current plan, as before), `nmSync` (starting snapshot 
 - **Couple link removed from Settings.** It is still available in Toolkit.
 - **Dedication and Donate.** Settings has a small card: "Inspired by people’s hardships ♡", one short plain line, and a Donate button with a bank icon. The account number is hidden; the button copies it and the message only says it was copied. It follows the app language and dark mode.
 - **Phone layout fixes.** Planned Budget category rows show the name across the full width with the totals on the line below, instead of wrapping onto four lines. Toolkit cards line up their Open buttons. Leftover "RSVP" wording on the e-Kad has been updated to "contacts for the day".
-
 
 
 ## Version 2.7.1
