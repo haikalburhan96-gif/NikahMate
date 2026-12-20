@@ -1,5 +1,11 @@
 # NikahMate
 
+## Version 1.0.10
+- The bottom menu is now a side panel. Tap the ☰ button at the top left to open it. The bar at the top shows the section you are in. The Android back button closes the panel first.
+- Hantaran trays can now have a photo each. Tap a tray, then "Add a photo of the tray" to pick one from the gallery. Tap the photo in the list to see it full size. Photos are shrunk to 900 px so they take little space.
+- Photos stay on the phone they were added on. They are not sent through Couple link and are not in backups. "Reset all data" deletes them too.
+- Android: the app now opens the gallery for photo fields. This uses the system picker and needs no new permission.
+
 ## Version 1.0.9
 - New in Toolkit: **Hantaran trays** (Dulang hantaran). Plan the trays from the groom's side and the bride's side (balasan) on two tabs. Each tray has its item, cost, who decorates it and notes, and a progress tag you tap to move from Planned to Bought to Decorated. Each side shows its total cost and how many trays are ready.
 - "Use suggested trays" fills in 7 trays for the groom's side and 9 for the bride's side, which you can then edit. A tip checks the custom of odd numbers with the bride's side returning two more.
