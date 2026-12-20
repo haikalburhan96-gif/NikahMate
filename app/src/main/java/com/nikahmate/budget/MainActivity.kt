@@ -408,8 +408,9 @@ class MainActivity : Activity() {
             return
         }
         // Let the page close dialogs and return from toolkit screens first.
-        webView.evaluateJavascript("(window.nmBack && window.nmBack()) ? 'handled' : 'exit'") { result ->
-            if (result == null || !result.contains("handled")) finish()
+        // If the page throws while handling back, stay in the app rather than closing it.
+        webView.evaluateJavascript("(function(){try{return (window.nmBack && window.nmBack()) ? 'handled' : 'exit'}catch(e){return 'handled'}})()") { result ->
+            if (result == null || result.contains("exit")) finish()
         }
     }
 }

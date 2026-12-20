@@ -1,5 +1,9 @@
 # NikahMate
 
+## Version 1.0.14
+- Back now goes one screen at a time, in the order you opened them, on iPhone (swipe back) and Android (back button or gesture). Pop-ups and the side panel close first. Going to Preparation from the menu starts a fresh trail.
+- Android: on the Preparation (home) screen, the first back shows "Press back again to exit", and a second back within 2 seconds closes the app. The app no longer closes if something goes wrong while handling back.
+
 ## Version 1.0.13
 - Removed swipe-to-open for the side panel, because it still clashed with the phone's swipe-back gesture on iPhone and Android. Open the panel with the ☰ button at the top left. Tap outside the panel or press back to close it. Swipe-back now always goes back.
 
