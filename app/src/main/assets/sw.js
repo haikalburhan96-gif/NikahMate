@@ -1,6 +1,6 @@
 // NikahMate offline support for the iPhone / web version.
 // Raise CACHE when you release a new version so phones pick up the update.
-const CACHE = 'nikahmate-1.0.8';
+const CACHE = 'nikahmate-1.0.9';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
@@ -28,3 +28,4 @@ self.addEventListener('fetch', e => {
   }
   e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
 });
+ 
