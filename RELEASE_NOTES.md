@@ -1,4 +1,4 @@
-## NikahMate v1.0.11 🤍
+## NikahMate v1.0.12 🤍
 
 **Baharu / New:** Menu kini di panel sisi. Tekan butang ☰ di atas kiri atau leret ke kanan untuk membukanya. / The menu is now a side panel. Tap the ☰ button at the top left or swipe right to open it.
 
@@ -22,7 +22,7 @@ Aplikasi perancang perkahwinan percuma untuk bakal pengantin di Malaysia.
 
 Percuma, tanpa iklan, tanpa akaun. Semua data disimpan dalam telefon anda sahaja.
 
-**Cara pasang:** muat turun `NikahMate-v1.0.11.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
+**Cara pasang:** muat turun `NikahMate-v1.0.12.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
 
 **Keselamatan:** NikahMate **tidak meminta sebarang kebenaran (permission)**: tiada akses SMS, kenalan, lokasi atau internet. Jika anda menerima APK "NikahMate" melalui WhatsApp daripada orang yang tidak dikenali, jangan pasang. Muat turun hanya dari halaman ini.
 
@@ -34,7 +34,7 @@ A free wedding planner for brides and grooms in Malaysia: budget tracking, a 105
 
 Free, no ads, no account. All data stays on your phone.
 
-**Install:** download `NikahMate-v1.0.11.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
+**Install:** download `NikahMate-v1.0.12.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
 
 **Safety:** NikahMate asks for **no permissions at all**: no SMS, contacts, location or internet access. If someone you don't know sends you a "NikahMate" APK on WhatsApp, don't install it. Only download it from this page.
 

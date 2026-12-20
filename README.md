@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.12
+- Fixed: swiping to open the side panel clashed with Android's swipe-back gesture. The left edge strip now belongs only to Android's back gesture. To open the panel, start the swipe a little further in. If both still register at once, only the panel opens and the app does not go back.
+
 ## Version 1.0.11
 - Swipe right to open the side panel, and swipe left to close it. Start the swipe in the left part of the screen, not at the very edge, because Android uses the edge for its own back gesture. Swipes on rows that swipe to delete and on sideways-scrolling strips still work as before.
 - Settings › About no longer shows "Malaysia-first wedding planning app".
