@@ -1,5 +1,9 @@
 # NikahMate
 
+## Version 1.0.15
+- Web app (iPhone and Android browsers): back no longer leaves the app after one step. The app now adds one history entry for each back step while you tap, because browsers skip entries added without a tap.
+- Releases: a tag starting with a capital V (for example V1.0.15) now also builds the signed APK.
+
 ## Version 1.0.14
 - Back now goes one screen at a time, in the order you opened them, on iPhone (swipe back) and Android (back button or gesture). Pop-ups and the side panel close first. Going to Preparation from the menu starts a fresh trail.
 - Android: on the Preparation (home) screen, the first back shows "Press back again to exit", and a second back within 2 seconds closes the app. The app no longer closes if something goes wrong while handling back.
