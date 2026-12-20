@@ -1,4 +1,6 @@
-## NikahMate v1.0.8 🤍
+## NikahMate v1.0.9 🤍
+
+**Baharu / New:** Dulang hantaran dalam Alatan. Rancang dulang daripada pihak lelaki dan pihak perempuan (balasan), dengan kos, siapa yang menggubah, dan kemajuan (Dirancang, Sudah dibeli, Siap digubah). Mulakan dengan 7 dan 9 cadangan dulang, dan kongsi senarai dengan keluarga melalui WhatsApp. Kos dulang yang sudah dibeli dikira terus dalam bajet. / Hantaran trays in Toolkit. Plan the trays from the groom's side and the bride's side (balasan), with cost, who decorates each one, and progress (Planned, Bought, Decorated). Start from 7 and 9 suggested trays, and share the list with family on WhatsApp. The cost of bought trays counts in your budget automatically.
 
 **Baharu / New:** Versi web (iPhone) kini mengira bilangan pengguna secara tanpa nama menggunakan GoatCounter, tanpa kuki dan tanpa data peribadi. Tiada nama atau data bajet dihantar. Aplikasi Android (APK) tidak berubah dan masih tidak memerlukan akses internet. / The web (iPhone) version now counts users anonymously with GoatCounter, with no cookies and no personal data. No names or budget data are sent. The Android app (APK) is unchanged and still needs no internet access.
 
@@ -16,7 +18,7 @@ Aplikasi perancang perkahwinan percuma untuk bakal pengantin di Malaysia.
 
 Percuma, tanpa iklan, tanpa akaun. Semua data disimpan dalam telefon anda sahaja.
 
-**Cara pasang:** muat turun `NikahMate-v1.0.8.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
+**Cara pasang:** muat turun `NikahMate-v1.0.9.apk` di bawah (bahagian *Assets*), buka fail itu, dan benarkan "Pasang apl tidak diketahui" jika diminta.
 
 **Keselamatan:** NikahMate **tidak meminta sebarang kebenaran (permission)**: tiada akses SMS, kenalan, lokasi atau internet. Jika anda menerima APK "NikahMate" melalui WhatsApp daripada orang yang tidak dikenali, jangan pasang. Muat turun hanya dari halaman ini.
 
@@ -28,7 +30,7 @@ A free wedding planner for brides and grooms in Malaysia: budget tracking, a 105
 
 Free, no ads, no account. All data stays on your phone.
 
-**Install:** download `NikahMate-v1.0.8.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
+**Install:** download `NikahMate-v1.0.9.apk` under *Assets* below, open it, and allow "Install unknown apps" if asked.
 
 **Safety:** NikahMate asks for **no permissions at all**: no SMS, contacts, location or internet access. If someone you don't know sends you a "NikahMate" APK on WhatsApp, don't install it. Only download it from this page.
 

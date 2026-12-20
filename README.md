@@ -1,5 +1,12 @@
 # NikahMate
 
+## Version 1.0.9
+- New in Toolkit: **Hantaran trays** (Dulang hantaran). Plan the trays from the groom's side and the bride's side (balasan) on two tabs. Each tray has its item, cost, who decorates it and notes, and a progress tag you tap to move from Planned to Bought to Decorated. Each side shows its total cost and how many trays are ready.
+- "Use suggested trays" fills in 7 trays for the groom's side and 9 for the bride's side, which you can then edit. A tip checks the custom of odd numbers with the bride's side returning two more.
+- Trays marked Bought or Decorated count as actual spending on the budget item "Dulang hantaran" (Budget › Cincin dan hantaran), for both sides together. Planned trays do not count until they are bought. Expenses you record on that item yourself are kept and added on top.
+- "Share tray list" sends both lists (without prices) to family or the gubahan maker on WhatsApp.
+- Trays sync between both phones with Couple link and appear in the Change log. Partners on 1.0.8 or older ignore tray changes until they update.
+
 ## Version 1.0.7
 - The countdown card now shows only the countdown numbers. The design picture picker opens in a small popup when you tap "Share as image".
 - Bottom menu order is now Home, Finance, Budget, Toolkit, Reports, Settings.
