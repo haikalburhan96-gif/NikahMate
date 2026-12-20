@@ -235,6 +235,7 @@ Storage keys: `nmBudget` (current plan, as before), `nmSync` (starting snapshot 
 - **Phone layout fixes.** Planned Budget category rows show the name across the full width with the totals on the line below, instead of wrapping onto four lines. Toolkit cards line up their Open buttons. Leftover "RSVP" wording on the e-Kad has been updated to "contacts for the day".
 
 
+
 ## Version 2.7.1
 - Same as the final 2.7.0 build (compact "Made with love for Nayla Elena" card with a Donate button), re-issued with a new version number so it installs as an update over earlier 2.7.0 builds.
 - The APK is now named `NikahMate-v2.7.1.apk` instead of `app-debug.apk`, and the GitHub Actions download is named `NikahMate-v2.7.1`. The project name in Android Studio is now NikahMate.
