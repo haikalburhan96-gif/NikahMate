@@ -1,4 +1,6 @@
-## NikahMate v1.0.18 🤍
+## NikahMate v1.0.19 🤍
+
+**Baharu / New:** Ikon aplikasi dan logo NikahMate kini berwarna merah jambu, sepadan dengan tema baharu. / The app icon and NikahMate logo are now pink to match the new theme.
 
 **Baharu / New:** Rupa baharu berwarna merah jambu lembut di seluruh aplikasi, dalam mod cerah dan gelap. / A fresh blush pink look across the whole app, in light and dark mode.
 

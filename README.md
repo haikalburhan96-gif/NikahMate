@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.19
+- The app icon and NikahMate logo are now blush pink to match the theme.
+
 ## Version 1.0.18
 - New blush pink colour theme across the whole app, in light and dark mode. e-Kad and countdown card designs keep their own colours.
 
