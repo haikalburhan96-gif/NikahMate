@@ -490,7 +490,7 @@ html.pwa body{padding-top:env(safe-area-inset-top)}html.ios-hint body{padding-bo
 .eks-gb .btn.eks-sm{width:100%;white-space:normal}
 .eks-gb .btn[disabled]{opacity:.6}
 .eks-pv{display:none;position:fixed;inset:0;z-index:70;background:#141012;flex-direction:column}
-.eks-pv.show{display:flex}
+.eks-pv.show{display:flex}body.eks-pv-on .page.active,body.eks-pv-on .app-bar{visibility:hidden}.eks-gc{content-visibility:auto;contain-intrinsic-size:auto 560px}
 body.eks-pv-on{overflow:hidden}
 .eks-pv-bar{display:flex;align-items:center;gap:8px;padding:8px 10px;padding-top:max(8px,env(safe-area-inset-top));color:#fff}
 .eks-pv-bar b{flex:1;font-size:14px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1512,7 +1512,7 @@ setTimeout(syncAppBar,0);
 const SUB_PAGES=['planner','hantaran','couple','changelog','ekad','ekgallery','guide'];let subReturn='value';
 function activePage(){return ((document.querySelector('.page.active')||{}).id||'page-preparation').replace('page-','')}
 function showPage(page,navKey){let nav=navKey||page;document.querySelectorAll('.nav-btn').forEach(x=>x.classList.toggle('active',x.dataset.page===nav));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+page));window.scrollTo(0,0);if(page==='preparation'&&typeof restoreCdScroll==='function')setTimeout(restoreCdScroll,40);setTimeout(syncAppBar,0)}
-function openTool(t){if(t==='preparation'){showPage('preparation');return}let from=activePage();if(!SUB_PAGES.includes(from))subReturn=from;showPage(t,subReturn);if(t==='couple')fillCoupleForm();if(t==='ekad'){el('ekPreviewWrap').classList.add('loading');el('ekPreviewWrap').classList.remove('full');ekadFillForm();setTimeout(renderEkadPreview,60)}if(t==='ekgallery')eksRenderGallery();if(t!=='ekad')eksStopDemo();renderV22();applyLanguage()}
+function openTool(t){try{localStorage.setItem('nmLastTool',t)}catch(e){}if(t==='preparation'){showPage('preparation');return}let from=activePage();if(!SUB_PAGES.includes(from))subReturn=from;showPage(t,subReturn);if(t==='couple')fillCoupleForm();if(t==='ekad'){el('ekPreviewWrap').classList.add('loading');el('ekPreviewWrap').classList.remove('full');ekadFillForm();setTimeout(renderEkadPreview,60)}if(t==='ekgallery')eksRenderGallery();if(t!=='ekad')eksStopDemo();renderV22();applyLanguage()}
 /* Back steps through the screens one at a time, in the order they were opened (nmStack).
    Coming back to the home screen (Preparation) by the menu clears the trail. On Android, back on the
    home screen shows "Press back again to exit" and only a second press within 2 seconds closes the app. */
@@ -2811,6 +2811,10 @@ document.addEventListener('focusout',e=>{const t=e.target;if(!t||t.tagName!=='IN
  /* right after the first-time tour (finished or skipped), always offer to install, even if snoozed */
  document.addEventListener('nm-tour-done',()=>{if(installed||isStandalone()||!(ios||android||deferred))return;if(busy()){setTimeout(()=>document.dispatchEvent(new Event('nm-tour-done')),1000);return}open()});
 })();
+/* Android restarts the page if its renderer was stopped to free memory (MainActivity adds ?recover=1).
+   Reopen the toolkit screen the person was on, so it feels like a refresh rather than a crash. */
+(function(){if(!/[?&]recover=1/.test(location.search))return;let t='';try{t=localStorage.getItem('nmLastTool')||''}catch(e){}
+ setTimeout(()=>{if(t&&t!=='preparation'&&SUB_PAGES.includes(t)&&el('page-'+t))openTool(t);toast(L('NikahMate reloaded to free up memory','NikahMate dimuat semula untuk menjimatkan memori'))},400)})();
 
 </script><script>
 /* Anonymous visitor count for the web version only (GoatCounter, no cookies, no personal data). The Android APK never loads it. */
