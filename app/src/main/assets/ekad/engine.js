@@ -10,7 +10,7 @@
    NMEkad.register({...}) from the js file, and add the id to TEMPLATE_IDS below. */
 (function () {
   'use strict';
-  const TEMPLATE_IDS = ['botanical-watercolor', 'romantic-garden', 'vintage-botanical', 'royal-songket',
+  const TEMPLATE_IDS = ['classic-arch', 'botanical-watercolor', 'romantic-garden', 'vintage-botanical', 'royal-songket',
     'traditional-heritage', 'elegant-pelamin', 'minimalist-luxury', 'modern-arch', 'dark-royal',
     'pastel-dream', 'couple-illustration', 'kampung-nostalgia'];
   const CATEGORIES = [

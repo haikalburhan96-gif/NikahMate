@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.25
+- New e-Kad design "Classic Arch" (13 designs in the gallery), with Botanical cream, Royal songket and Kampung sand colour styles.
+
 ## Version 1.0.24
 - Animated digital e-Kad studio: a gallery of 12 designs (each with its own illustrations, fonts and opening animation), search and category filters, full-screen preview, style controls (colours, fonts, decorations, music, couple photo), and one shareable invitation link (`kad/`) with RSVP, Maps, WhatsApp, countdown and music.
 - Templates live in `app/src/main/assets/ekad/templates/<id>/` (template.js + template.css), run by `ekad/engine.js`. To add one, add a folder and its id to `TEMPLATE_IDS`.

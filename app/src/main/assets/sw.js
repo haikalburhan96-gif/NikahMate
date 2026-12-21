@@ -1,13 +1,13 @@
 // NikahMate offline support for the iPhone / web version.
 // Raise CACHE when you release a new version so phones pick up the update.
-const CACHE = 'nikahmate-1.0.24';
+const CACHE = 'nikahmate-1.0.25';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
   './fonts/great-vibes-latin-400-normal.woff2', './fonts/great-vibes-latin-ext-400-normal.woff2',
   './fonts/cormorant-garamond-latin-600-normal.woff2', './fonts/cormorant-garamond-latin-600-italic.woff2',
   './fonts/cormorant-garamond-latin-700-normal.woff2',
-  './kad/index.html', './ekad/engine.js?v=1', './ekad/engine.css?v=1', './ekad/lib/lz-string.min.js'
+  './kad/index.html', './ekad/engine.js?v=2', './ekad/engine.css?v=2', './ekad/lib/lz-string.min.js'
 ];
 // e-Kad designs and their fonts are saved the first time they are opened (see fetch below).
 self.addEventListener('install', e => {
