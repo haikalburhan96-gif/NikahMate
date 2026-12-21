@@ -1,3 +1,7 @@
+## NikahMate v1.0.26 🤍
+
+**Baharu / New:** Reka bentuk e-Kad baharu "Kampung Senja": lukisan cat air kampung waktu senja di bawah gerbang ukiran emas, dengan rumah kayu, pohon kelapa dan pasangan pengantin. Matahari dan pelita bercahaya, kelopak bunga berguguran, dan semua tulisan boleh diubah. Tiga warna tulisan: Hijau padi, Perang jati dan Mawar senja. / New e-Kad design "Kampung Senja": a watercolour painting of a kampung at sunset under a carved gold arch, with a wooden house, coconut palms and the bridal couple. The sun and lamps glow, petals drift down, and all the wording is editable. Three text colours: Padi green, Teak brown and Sunset rose.
+
 ## NikahMate v1.0.25 🤍
 
 **Baharu / New:** Reka bentuk e-Kad baharu "Gerbang Klasik": kad tinggi di bawah gerbang berganda, bunga di kedua-dua tepi, semua butiran dalam satu halaman dan figura pasangan di kaki kad. Tiga gaya warna: Krim botanikal, Songket diraja dan Pasir kampung. / New e-Kad design "Classic Arch": a tall card under a double arch, flowers down both sides, every detail on one page and a couple figure at the foot. Three colour styles: Botanical cream, Royal songket and Kampung sand.

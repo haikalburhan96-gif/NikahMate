@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.26
+- New e-Kad design "Kampung Senja" from kal's painted template (14 designs in the gallery, shown first): a watercolour kampung at sunset under a carved gold arch, with all wording as live text. The sun and house lamps glow, petals drift down and light motes float up. Padi green, Teak brown and Sunset rose text colours. The painting is `ekad/templates/kampung-senja/scene.jpg`.
+
 ## Version 1.0.25
 - New e-Kad design "Classic Arch" (13 designs in the gallery), with Botanical cream, Royal songket and Kampung sand colour styles.
 
