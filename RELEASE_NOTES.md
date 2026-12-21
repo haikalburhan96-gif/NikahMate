@@ -1,6 +1,6 @@
 ## NikahMate v1.0.16 🤍
 
-**Baharu / New:** Butang "Kongsi NikahMate" di panel sisi (☰). Ia menghantar pautan aplikasi web (iPhone) dan aplikasi Android kepada rakan dan keluarga melalui WhatsApp atau mana-mana aplikasi. / A "Share NikahMate" button in the side panel (☰). It sends the web app (iPhone) and Android app links to friends and family on WhatsApp or any app.
+**Baharu / New:** Butang "Kongsi NikahMate" di panel sisi (☰). Ia menghantar pautan aplikasi web kepada rakan dan keluarga melalui WhatsApp atau mana-mana aplikasi. / A "Share NikahMate" button in the side panel (☰). It sends the web app link to friends and family on WhatsApp or any app.
 
 **Dibaiki / Fixed:** Butang kembali tidak lagi menutup aplikasi selepas kembali dari Alatan. Ia kini kembali ke skrin utama dahulu. / Back no longer closes the app after returning from a Toolkit feature. It now goes to the home screen first.
 
