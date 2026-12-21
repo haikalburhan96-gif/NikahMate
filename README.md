@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.28
+- Fix: tick boxes inside `.field` (e-Kad form) stretched to full width and sat above their labels; `.field label.done-label` is now a flex row with a 20px checkbox.
+
 ## Version 1.0.27
 - The e-Kad page has a two-option switch at the top (#ekMode): Animated e-Kad (studio) or Picture card (#ekPicSec, moved up from the bottom and no longer collapsible). The choice is kept in localStorage `nmEkMode`. Back was checked on every screen (menu pages, toolkit tools, e-Kad gallery, previews, picture card full view, drawer).
 - Fix: the Android app closed after previewing e-Kad designs. MainActivity now handles `onRenderProcessGone` by rebuilding the WebView and loading `index.html?recover=1`, which reopens the last toolkit screen (`nmLastTool`). The page under the full-screen preview is hidden and off-screen gallery cards use `content-visibility:auto` to use less memory.

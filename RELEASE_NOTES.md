@@ -1,3 +1,7 @@
+## NikahMate v1.0.28 🤍
+
+**Dibaiki / Fixed:** Kotak tanda dalam borang e-Kad ("Tunjuk nama pengantin lelaki dahulu", "Tunjuk Bismillah") kini berada di sebelah labelnya. / The tick boxes in the e-Kad form ("Show the groom's name first", "Show Bismillah") now sit beside their labels.
+
 ## NikahMate v1.0.27 🤍
 
 **Diperbaiki / Improved:** Halaman e-Kad kini ada dua pilihan di atas: e-Kad animasi atau Kad gambar. Kad gambar tidak lagi tersembunyi di bawah. / The e-Kad page now has two choices at the top: Animated e-Kad or Picture card. The picture card is no longer hidden at the bottom.
