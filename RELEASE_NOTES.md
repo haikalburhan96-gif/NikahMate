@@ -1,3 +1,7 @@
+## NikahMate v1.0.23 🤍
+
+**Dibaiki / Fixed:** Tetingkap "Pasang NikahMate" kini sentiasa muncul sejurus selepas lawatan aplikasi, dan Set Semula juga mengosongkan pilihan "Bukan sekarang". / The "Install NikahMate" popup now always appears right after the app tour, and Reset also clears the "Not now" choice.
+
 ## NikahMate v1.0.22 🤍
 
 **Baharu / New:** Versi web kini menunjukkan tetingkap "Pasang NikahMate" selepas sambutan dan lawatan. Di Android, tekan Pasang aplikasi; di iPhone, ikut langkah Kongsi > Tambah ke Skrin Utama. "Bukan sekarang" menyembunyikannya selama 3 hari, dan "Pasang aplikasi" sentiasa ada dalam menu. / The web version now shows an "Install NikahMate" popup after the welcome and tour. On Android, tap Install app; on iPhone, follow the Share > Add to Home Screen steps. "Not now" hides it for 3 days, and "Install app" is always in the menu.
