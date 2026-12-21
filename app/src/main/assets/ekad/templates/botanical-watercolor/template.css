@@ -1,0 +1,62 @@
+/* Botanical Watercolor */
+.ekt-botanical-watercolor{--cover-bg:var(--bg);--dock-bg:rgba(255,253,248,.86);--sheet-bg:#fffdf8;--btn-fg:#fff}
+.ekt-botanical-watercolor .bw-paper{inset:0;background:var(--bg);background-image:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.7),transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ekt-botanical-watercolor .bw-wash{inset:0;width:100%;height:100%}
+.ekt-botanical-watercolor .w1{fill:var(--w1)}.ekt-botanical-watercolor .w2{fill:var(--w2)}.ekt-botanical-watercolor .w3{fill:var(--w1);opacity:.35}
+.ekt-botanical-watercolor.no-wash .bw-wash{display:none}
+.ekt-botanical-watercolor .bw-frame{inset:0;width:100%;height:100%;fill:none;stroke:var(--accent);stroke-width:1.2;opacity:.85}
+.ekt-botanical-watercolor .bw-frame .thin,.ekt-botanical-watercolor .bw-corner .thin{stroke-width:.6;opacity:.7}
+.ekt-botanical-watercolor .bw-corner{width:64px;height:64px;fill:none;stroke:var(--accent);stroke-width:1.3;stroke-linecap:round}
+.ekt-botanical-watercolor .fillg{fill:var(--accent);stroke:none}
+.ekt-botanical-watercolor .bw-corner.tl{top:10px;left:10px}
+.ekt-botanical-watercolor .bw-corner.tr{top:10px;right:10px;transform:scaleX(-1)}
+.ekt-botanical-watercolor .bw-corner.bl{bottom:10px;left:10px;transform:scaleY(-1)}
+.ekt-botanical-watercolor .bw-corner.br{bottom:10px;right:10px;transform:scale(-1,-1)}
+.ekt-botanical-watercolor.no-frame .bw-frame,.ekt-botanical-watercolor.no-frame .bw-corner{display:none}
+.ekt-botanical-watercolor .bw-cl{width:min(78%,350px)}
+.ekt-botanical-watercolor .bw-cl.tl{top:-6px;left:-8px}
+.ekt-botanical-watercolor .bw-cl.br{bottom:-8px;right:-8px}
+.ekt-botanical-watercolor.no-flowers .bw-cl{display:none}
+.ekt-botanical-watercolor .bw-stem{fill:none;stroke:var(--l2);stroke-width:1.5;stroke-linecap:round;opacity:.8}
+.ekt-botanical-watercolor .bw-lf{opacity:.88;mix-blend-mode:multiply}
+.ekt-botanical-watercolor .bw-lvein{fill:none;stroke:var(--l2);stroke-width:.6;opacity:.55}
+.ekt-botanical-watercolor .bw-pet{stroke:var(--l3);stroke-width:.5}
+.ekt-botanical-watercolor .bw-shd{fill:var(--l1);opacity:.35}
+.ekt-botanical-watercolor .bw-vein{fill:none;stroke:var(--pe);stroke-width:.7}
+.ekt-botanical-watercolor .bw-eye{fill:var(--pc)}.ekt-botanical-watercolor .bw-eye2{fill:#d9c57d;opacity:.8}
+.ekt-botanical-watercolor .bw-s-pw{stop-color:var(--pw)}.ekt-botanical-watercolor .bw-s-pe{stop-color:var(--pe)}.ekt-botanical-watercolor .bw-s-pc{stop-color:var(--pc)}.ekt-botanical-watercolor .bw-s-tip{stop-color:var(--tip)}
+.ekt-botanical-watercolor .bw-s-l1{stop-color:var(--l1)}.ekt-botanical-watercolor .bw-s-l2{stop-color:var(--l2)}.ekt-botanical-watercolor .bw-s-l3{stop-color:var(--l3)}
+.ekt-botanical-watercolor .bw-sway{transform-box:fill-box}
+.ekt-botanical-watercolor .bw-sway.tl{transform-origin:0 0}.ekt-botanical-watercolor .bw-sway.br{transform-origin:100% 100%}
+.ekt-botanical-watercolor.is-live .bw-sway{animation:bw-sway 9s ease-in-out infinite}
+.ekt-botanical-watercolor.is-live .bw-sway.br{animation-delay:-4s}
+@keyframes bw-sway{0%,100%{transform:rotate(0)}50%{transform:rotate(1.4deg)}}
+.ekt-botanical-watercolor .bw-text{z-index:2;padding:110px 34px 120px;display:flex;flex-direction:column;align-items:center}
+.ekt-botanical-watercolor .bw-bism{font-family:'Noto Naskh Arabic','Amiri','Geeza Pro',serif;font-size:21px;color:var(--accent);margin:0 0 18px}
+.ekt-botanical-watercolor .bw-kicker{margin:0 0 10px;font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--accent);padding-left:.42em}
+.ekt-botanical-watercolor .bw-names{margin:0;font-weight:400;display:flex;flex-direction:column;align-items:center;line-height:1}
+.ekt-botanical-watercolor .bw-n{font-family:var(--f-script);font-size:calc(60px*var(--f-scale));color:var(--ink);padding:.12em .3em .18em;max-width:330px;}
+.ekt-botanical-watercolor .bw-amp{font-family:var(--f-display);font-style:italic;font-size:30px;color:var(--accent);margin:-6px 0 -4px}
+.ekt-botanical-watercolor .bw-rule{width:150px;margin:18px 0 14px;fill:none;stroke:var(--accent);stroke-width:1}
+.ekt-botanical-watercolor .bw-date{margin:0;display:flex;flex-direction:column;gap:2px;font-family:var(--f-display)}
+.ekt-botanical-watercolor .bw-date span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+.ekt-botanical-watercolor .bw-date b{font-size:23px;font-weight:600;color:var(--ink)}
+.ekt-botanical-watercolor .bw-time{margin:4px 0 0;font-size:15px;color:var(--soft)}
+.ekt-botanical-watercolor .bw-venue{margin:10px 0 0;font-family:var(--f-display);font-style:italic;font-size:17px;color:var(--soft);max-width:26ch}
+/* cover */
+.ekt-botanical-watercolor .bw-cv{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;margin-top:-70px}
+.ekt-botanical-watercolor .bw-mono{position:relative;width:220px;height:220px;display:grid;place-items:center;margin:8px 0 14px}
+.ekt-botanical-watercolor .bw-ring{position:absolute;inset:0;fill:none;stroke:var(--accent);stroke-width:1}
+.ekt-botanical-watercolor .bw-ring .thin{stroke-width:.5}
+.ekt-botanical-watercolor .bw-cv-sprig{position:absolute;width:170px;left:-34px;bottom:-14px}
+.ekt-botanical-watercolor .bw-ini{font-family:var(--f-script);font-size:64px;color:var(--ink);display:flex;align-items:center;gap:6px}
+.ekt-botanical-watercolor .bw-ini i{font-family:var(--f-display);font-size:24px;color:var(--accent)}
+.ekt-botanical-watercolor .bw-cv-names{margin:0;font-family:var(--f-display);font-size:20px;font-weight:600;letter-spacing:.06em}
+.ekt-botanical-watercolor .bw-cv-date{margin:4px 0 0;font-size:13px;letter-spacing:.3em;color:var(--soft)}
+/* body */
+.ekt-botanical-watercolor .ekv-body{background:var(--bg)}
+.ekt-botanical-watercolor .bw-divw{display:flex;justify-content:center}
+.ekt-botanical-watercolor .bw-div{width:170px;height:32px}
+.ekt-botanical-watercolor .ekb-full{font-family:var(--f-script);font-weight:400;font-size:calc(36px*var(--f-scale));line-height:1.15}
+.ekt-botanical-watercolor .ekb-amp{font-family:var(--f-display);font-style:italic;font-size:24px}
+.ekt-botanical-watercolor .ekb-photo{border-radius:50%;width:190px;height:190px;border:6px solid #fff;box-shadow:0 0 0 1px var(--line),0 14px 30px rgba(80,90,70,.15)}

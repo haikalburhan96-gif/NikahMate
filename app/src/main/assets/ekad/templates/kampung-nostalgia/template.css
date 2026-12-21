@@ -1,0 +1,65 @@
+/* Kampung Nostalgia */
+.ekt-kampung-nostalgia{--dock-bg:rgba(252,246,236,.9);--sheet-bg:#fdf8ef;--btn-fg:#fff;--open-bg:var(--btn-bg);--open-fg:#fff;--open-line:transparent}
+.ekt-kampung-nostalgia .ekv-hero{justify-content:flex-start}
+.ekt-kampung-nostalgia .kn-paperbg{inset:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .22 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ekt-kampung-nostalgia .kn-view{position:relative;width:100%;height:58vh;height:58svh;min-height:380px;max-height:560px}
+.ekv-thumb.ekt-kampung-nostalgia .kn-view{height:440px}
+.ekt-kampung-nostalgia .kn-scene{inset:0;width:100%;height:100%}
+.ekt-kampung-nostalgia .kn-grain{inset:0;mix-blend-mode:multiply;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .7 0 0 0 0 .55 0 0 0 0 .4 0 0 0 .25 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ekt-kampung-nostalgia .kn-s1{stop-color:var(--s1)}.ekt-kampung-nostalgia .kn-s2{stop-color:var(--s2)}.ekt-kampung-nostalgia .kn-s3{stop-color:var(--s3)}.ekt-kampung-nostalgia .kn-s4{stop-color:var(--s4)}
+.ekt-kampung-nostalgia .kn-sun1{stop-color:var(--sun1)}.ekt-kampung-nostalgia .kn-sun2{stop-color:var(--sun1)}
+.ekt-kampung-nostalgia .kn-sun{fill:var(--sun)}
+.ekt-kampung-nostalgia.is-live .kn-glow{animation:kn-glow 6s ease-in-out infinite}
+@keyframes kn-glow{50%{opacity:.75}}
+.ekt-kampung-nostalgia .kn-cloud{fill:#fff;opacity:.55}.ekt-kampung-nostalgia .kn-cloud.c2{fill:#ffe6dc;opacity:.6}
+.ekt-kampung-nostalgia.is-live:not(.no-motion) .kn-cloud{animation:kn-drift 26s ease-in-out infinite alternate}
+.ekt-kampung-nostalgia.is-live:not(.no-motion) .kn-cloud.c2{animation-duration:34s;animation-direction:alternate-reverse}
+@keyframes kn-drift{from{transform:translateX(-18px)}to{transform:translateX(26px)}}
+.ekt-kampung-nostalgia .kn-birds{fill:none;stroke:rgba(60,40,50,.55);stroke-width:1.3;stroke-linecap:round}
+.ekt-kampung-nostalgia .kn-h1{fill:var(--h1);opacity:.85}.ekt-kampung-nostalgia .kn-h2{fill:var(--h2);opacity:.9}
+.ekt-kampung-nostalgia .kn-field{fill:var(--field)}
+.ekt-kampung-nostalgia .kn-row{fill:none;stroke:var(--row);stroke-width:1.2;opacity:.6}
+.ekt-kampung-nostalgia .kn-wd{fill:var(--wood)}.ekt-kampung-nostalgia .kn-wd2{fill:var(--wood2)}
+.ekt-kampung-nostalgia .kn-win{fill:var(--win)}
+.ekt-kampung-nostalgia .kn-door{fill:var(--wood2)}
+.ekt-kampung-nostalgia .kn-roof{fill:var(--roof)}.ekt-kampung-nostalgia .kn-gable{fill:var(--gable)}
+.ekt-kampung-nostalgia .kn-cross,.ekt-kampung-nostalgia .kn-stair{fill:none;stroke:var(--roof);stroke-width:2;stroke-linecap:round}
+.ekt-kampung-nostalgia .kn-trunk{fill:var(--trunk)}
+.ekt-kampung-nostalgia .kn-rib{fill:none;stroke:var(--palm);stroke-width:2;stroke-linecap:round}
+.ekt-kampung-nostalgia .kn-leaflet{fill:none;stroke:var(--palm);stroke-width:1.6;stroke-linecap:round}
+.ekt-kampung-nostalgia .kn-nut{fill:#5a5a2a}
+.ekt-kampung-nostalgia .kn-crown{transform-box:fill-box;transform-origin:50% 20%}
+.ekt-kampung-nostalgia.is-live:not(.no-motion) .kn-crown{animation:kn-sway 5.5s ease-in-out infinite}
+.ekt-kampung-nostalgia.is-live:not(.no-motion) .kn-palm:nth-of-type(2n) .kn-crown{animation-delay:-2s;animation-duration:6.5s}
+@keyframes kn-sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(3deg)}}
+.ekt-kampung-nostalgia .kn-sway2{transform-box:fill-box;transform-origin:bottom center}
+.ekt-kampung-nostalgia.is-live:not(.no-motion) .kn-sway2{animation:kn-sway2 4.5s ease-in-out infinite}
+@keyframes kn-sway2{50%{transform:skewX(2deg)}}
+.ekt-kampung-nostalgia .kn-bl{fill:var(--bush)}
+.ekt-kampung-nostalgia .kn-hibp{fill:var(--hib)}
+.ekt-kampung-nostalgia .kn-stam{stroke:#f5d36b;stroke-width:1.4}.ekt-kampung-nostalgia .kn-stamd{fill:#f5d36b}
+.ekt-kampung-nostalgia.no-flowers .kn-bush{display:none}
+.ekt-kampung-nostalgia .kn-tear{fill:var(--bg)}
+.ekt-kampung-nostalgia .kn-in{z-index:2;width:100%;padding:8px 28px 116px;display:flex;flex-direction:column;align-items:center;margin-top:-6px}
+.ekt-kampung-nostalgia .kn-k{margin:0;font-family:var(--f-display);font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);padding-left:.3em}
+.ekt-kampung-nostalgia .kn-names{margin:0;font-weight:400;display:flex;flex-direction:column;align-items:center;width:100%;line-height:1}
+.ekt-kampung-nostalgia .kn-n{font-family:var(--f-script);font-size:calc(52px*var(--f-scale));color:var(--ink);padding:.12em .3em .08em}
+.ekt-kampung-nostalgia .kn-amp{font-family:var(--f-display);font-style:italic;font-size:20px;color:var(--accent);margin:-6px 0}
+.ekt-kampung-nostalgia .kn-date{margin:10px 0 0;font-family:var(--f-display);font-size:16px;color:var(--ink)}
+.ekt-kampung-nostalgia .kn-time{margin:3px 0 0;font-size:14px;color:var(--soft);max-width:32ch}
+/* cover: postcard */
+.ekt-kampung-nostalgia .kn-post{position:relative;z-index:2;width:min(86%,330px);background:#fffaf0;padding:18px 18px 22px;margin-top:-60px;transform:rotate(-2.5deg);box-shadow:0 20px 40px rgba(90,60,30,.22);display:grid;grid-template-columns:1fr;gap:6px;text-align:left}
+.ekt-kampung-nostalgia .kn-stamp{width:100%;height:180px;overflow:hidden;border:6px solid #fff;outline:1px dashed rgba(120,80,50,.4);outline-offset:-3px}
+.ekt-kampung-nostalgia .kn-stamp svg{width:100%;height:100%}
+.ekt-kampung-nostalgia .kn-pm{position:absolute;right:14px;top:150px;width:78px;height:78px;border-radius:50%;border:2px solid rgba(150,60,50,.55);display:grid;place-items:center;transform:rotate(14deg);font:600 10px/1.2 var(--f-body);color:rgba(150,60,50,.75);letter-spacing:.1em;background:rgba(255,250,240,.6)}
+.ekt-kampung-nostalgia .kn-pk{margin:8px 0 0;font-family:var(--f-display);font-style:italic;font-size:14px;color:var(--soft)}
+.ekt-kampung-nostalgia .kn-pn{margin:0;font-family:var(--f-script);font-size:34px;line-height:1.15;color:var(--ink);max-width:76%}
+.ekt-kampung-nostalgia .kn-pl{display:block;height:1px;background:rgba(120,80,50,.25);margin:6px 0}
+.ekt-kampung-nostalgia .kn-pt{margin:0;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+/* body */
+.ekt-kampung-nostalgia .ekb-sec{z-index:1}
+.ekt-kampung-nostalgia .kn-div{width:120px;height:28px;margin:0 auto;display:block;position:relative;z-index:1}
+.ekt-kampung-nostalgia .kn-dl{fill:none;stroke:var(--accent);stroke-width:1}
+.ekt-kampung-nostalgia .ekb-full{font-family:var(--f-script);font-weight:400;font-size:calc(34px*var(--f-scale))}
+.ekt-kampung-nostalgia .ekb-h{font-family:var(--f-script);text-transform:none;letter-spacing:0;font-size:32px;font-weight:400}
+.ekt-kampung-nostalgia .ekb-photo{border-radius:4px;border:8px solid #fff;box-shadow:0 10px 24px rgba(90,60,30,.18);transform:rotate(-2deg)}

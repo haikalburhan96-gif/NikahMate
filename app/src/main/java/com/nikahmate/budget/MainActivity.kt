@@ -10,6 +10,7 @@ import android.widget.FrameLayout
 import android.webkit.JavascriptInterface
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.content.ContentValues
@@ -64,6 +65,23 @@ class MainActivity : Activity() {
         webView.settings.allowFileAccess = true
         webView.settings.allowContentAccess = false
         webView.webViewClient = object : WebViewClient() {
+            // Links from the e-Kad preview (Google Maps, Waze, WhatsApp, phone calls) open in
+            // their own apps instead of replacing NikahMate inside the WebView.
+            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
+                val uri = request?.url ?: return false
+                if (uri.scheme == "file" || uri.scheme == "about" || uri.scheme == "data" || uri.scheme == "blob") return false
+                return try {
+                    val intent = if (uri.scheme == "intent") Intent.parseUri(uri.toString(), Intent.URI_INTENT_SCHEME)
+                    else Intent(Intent.ACTION_VIEW, uri)
+                    intent.addCategory(Intent.CATEGORY_BROWSABLE)
+                    startActivity(intent)
+                    true
+                } catch (e: Exception) {
+                    Toast.makeText(this@MainActivity, "No app can open this link", Toast.LENGTH_SHORT).show()
+                    true
+                }
+            }
+
             override fun onPageFinished(view: WebView?, url: String?) {
                 super.onPageFinished(view, url)
                 pageReady = true

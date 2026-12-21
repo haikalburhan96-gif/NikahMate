@@ -1,3 +1,9 @@
+## NikahMate v1.0.24 🤍
+
+**Baharu / New:** e-Kad digital beranimasi. Pilih daripada 12 reka bentuk (Botanikal, Tradisional Melayu, Mewah Moden, Romantik, Minimalis), isi butiran sekali, dan hantar satu pautan kepada tetamu. Setiap jemputan ada pembukaan beranimasi, muzik, lokasi Google Maps/Waze, RSVP dan hubungi melalui WhatsApp, kiraan detik dan Tambah ke kalendar. Tukar warna, tulisan dan hiasan, tambah gambar pasangan, dan pratonton skrin penuh sebelum berkongsi. / Animated digital e-Kad. Choose from 12 designs (Botanical, Traditional Malay, Modern Luxury, Romantic, Minimalist), fill in your details once, and send guests one link. Each invitation has an animated opening, music, Google Maps/Waze location, WhatsApp RSVP and contact, a countdown and Add to calendar. Change colours, fonts and decorations, add a couple photo, and preview full screen before sharing.
+
+**Diperbaiki / Improved:** Kad gambar e-Kad yang lama masih ada di bawah "Kad gambar". / The old picture e-Kad is still there under "Picture card".
+
 ## NikahMate v1.0.23 🤍
 
 **Dibaiki / Fixed:** Tetingkap "Pasang NikahMate" kini sentiasa muncul sejurus selepas lawatan aplikasi, dan Set Semula juga mengosongkan pilihan "Bukan sekarang". / The "Install NikahMate" popup now always appears right after the app tour, and Reset also clears the "Not now" choice.
