@@ -1,3 +1,7 @@
+## NikahMate v1.0.22 🤍
+
+**Baharu / New:** Versi web kini menunjukkan tetingkap "Pasang NikahMate" selepas sambutan dan lawatan. Di Android, tekan Pasang aplikasi; di iPhone, ikut langkah Kongsi > Tambah ke Skrin Utama. "Bukan sekarang" menyembunyikannya selama 3 hari, dan "Pasang aplikasi" sentiasa ada dalam menu. / The web version now shows an "Install NikahMate" popup after the welcome and tour. On Android, tap Install app; on iPhone, follow the Share > Add to Home Screen steps. "Not now" hides it for 3 days, and "Install app" is always in the menu.
+
 ## NikahMate v1.0.21 🤍
 
 **Baharu / New:** Panduan nikah kini satu laluan bernombor yang interaktif, mengikut proses SPPIM: bersama, lelaki, perempuan, kemudian akad. Setiap langkah menunjukkan siapa yang perlu membuatnya. / The Nikah guide is now one numbered, interactive path that follows the SPPIM process: together, groom, bride, then the akad. Each step shows who does it.
