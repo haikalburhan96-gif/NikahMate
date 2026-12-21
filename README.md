@@ -1,6 +1,6 @@
 # NikahMate
 
-## Version 1.0.19
+## Version 1.0.20
 - The app icon and NikahMate logo are now blush pink to match the theme.
 
 ## Version 1.0.18
