@@ -1,3 +1,11 @@
+## NikahMate v1.0.21 🤍
+
+**Baharu / New:** Panduan nikah kini satu laluan bernombor yang interaktif, mengikut proses SPPIM: bersama, lelaki, perempuan, kemudian akad. Setiap langkah menunjukkan siapa yang perlu membuatnya. / The Nikah guide is now one numbered, interactive path that follows the SPPIM process: together, groom, bride, then the akad. Each step shows who does it.
+
+**Dibaiki / Fixed:** Senarai dulang hantaran kini dipaparkan dengan betul semula. / The hantaran tray list displays properly again.
+
+**Diperbaiki / Improved:** Senarai semak perkahwinan dibuang dari Alatan kerana sudah ada di halaman utama. Bahagian Reka bentuk e-Kad kini dilipat secara lalai. / Wedding checklist removed from Toolkit as it is already on the main page. The e-Kad Design section is now collapsed by default.
+
 ## NikahMate v1.0.20 🤍
 
 **Baharu / New:** Panduan nikah direka semula supaya lebih mudah diikuti: kad "Langkah seterusnya" di atas, langkah dibahagikan kepada 4 peringkat, tarikh sebenar bagi setiap langkah berdasarkan tarikh akad anda, dan senarai istilah. / The Nikah guide is redesigned to be easier to follow: a "Your next step" card at the top, steps split into 4 stages, real dates on every step based on your akad date, and a list of terms explained.
