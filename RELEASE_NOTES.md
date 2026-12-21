@@ -1,4 +1,6 @@
-## NikahMate v1.0.17 🤍
+## NikahMate v1.0.18 🤍
+
+**Baharu / New:** Rupa baharu berwarna merah jambu lembut di seluruh aplikasi, dalam mod cerah dan gelap. / A fresh blush pink look across the whole app, in light and dark mode.
 
 **Baharu / New:** Pengguna baharu kini disambut dengan tetingkap untuk menetapkan tarikh perkahwinan, diikuti lawatan ringkas aplikasi. Ulang lawatan di Tetapan. / New users now get a welcome popup to set the wedding date, followed by a short app tour. Replay the tour from Settings.
 

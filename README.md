@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.18
+- New blush pink colour theme across the whole app, in light and dark mode. e-Kad and countdown card designs keep their own colours.
+
 ## Version 1.0.17
 - First launch: a welcome popup asks for the wedding date (with an English / Bahasa Melayu switch), then a short app tour highlights the countdown, the checklist, the ☰ menu and each section. Both can be skipped. People who already set a date don't see it. Settings > About has "Show app tour again", and Reset all data shows the welcome again.
 
