@@ -527,6 +527,14 @@ html.pwa body{padding-top:env(safe-area-inset-top)}html.ios-hint body{padding-bo
 @keyframes gfUp{from{transform:translateY(100%)}to{transform:none}}
 #gfSheet .quick-dialog::before{content:'';display:block;width:40px;height:4px;border-radius:4px;background:var(--line);margin:-6px auto 10px}
 @media(prefers-reduced-motion:reduce){.gf-tree *,#gfSheet .quick-dialog{animation:none!important;transition:none!important}}
+
+.gf-path{position:relative}
+.gf-path::before{content:'';position:absolute;left:14px;top:14px;bottom:30px;width:2px;background:var(--line)}
+.gf-path .gf-n::before{display:none}
+.gf-path .gf-fill{position:absolute;left:14px;top:14px;width:2px;height:0;max-height:calc(100% - 44px);border-radius:2px;background:var(--green);transition:height .7s cubic-bezier(.2,.8,.2,1)}
+.gf-path .gf-n{padding-bottom:18px}
+.gf-who{display:inline-flex;align-self:flex-start;margin-top:3px;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;background:color-mix(in srgb,var(--lc) 14%,transparent);color:var(--lc)}
+.gf-n:not(.gf-n-both):not(.mine-lane) .gf-nt b{}
 </style>
 
 
@@ -1845,7 +1853,7 @@ function gfWhen(id){id=id.replace(/^[gb](kursus|hiv)$/,'$1');let v=gfAkadValue()
 function gfState(w,isDone){if(isDone||!w.e)return '';let t=new Date();t.setHours(0,0,0,0);if(t>w.e)return 'late';if(w.s&&t>=w.s)return 'now';return ''}
 let gfPop=null,gfAnimIn=true;
 const NM_SHORT={gkursus:['Pre-marriage course','Kursus kahwin'],gform:['Create SPPIM application','Cipta permohonan SPPIM'],gphoto:['Passport photos','Gambar pasport'],gkadi:['Tok imam: kariah stamp','Tok imam: cop kariah'],gupload:['Scan & upload','Imbas & muat naik'],gsubmit:['Hand in at PAID','Hantar ke PAID'],gletter:['Give the form to the bride’s side','Serah borang kepada pihak perempuan'],bkursus:['Pre-marriage course','Kursus kahwin'],bsppim:['Complete your SPPIM part','Lengkapkan bahagian SPPIM'],bform:['Complete your documents','Lengkapkan dokumen'],bphoto:['Passport photos','Gambar pasport'],bkadi:['Tok imam with your wali','Tok imam bersama wali'],bupload:['Hand in at the bride’s PAID','Hantar ke PAID perempuan'],sumpah:['Pesuruhjaya Sumpah','Pesuruhjaya Sumpah']};
-function gfWho(lane,role){return lane==='both'?L('Both of you','Berdua'):lane==='groom'?L('Groom','Pengantin lelaki'):L('Bride','Pengantin perempuan')}
+function gfWho(lane,role){return lane==='both'?L('Together','Bersama'):lane==='groom'?L('Groom','Pengantin lelaki'):L('Bride','Pengantin perempuan')}
 function gfSheetFill(id){let g=NM_FLOW.find(x=>x.id===id),b=el('gfSheetBody');if(!g||!b)return;let k=language==='ms'?1:0,done=guideDone(),w=gfWhen(g.id),i=NM_FLOW.indexOf(g),list=(arr,ol)=>`<${ol?'ol':'ul'} class="gf-${ol?'how':'bring'}">${arr.map(x=>`<li>${esc(x[k])}</li>`).join('')}</${ol?'ol':'ul'}>`;
  b.innerHTML=`<div class="quick-dialog-head"><small class="gf-skick gf-k-${g.lane}">${esc(L('Step','Langkah'))} ${i+1} · ${esc(gfWho(g.lane))}</small><button type="button" class="quick-close" data-gclose aria-label="${esc(L('Close','Tutup'))}">×</button></div><h3 class="gf-stitle">${esc(g.t[k])}</h3><p class="gf-swhen">🗓️ ${esc(w.t)}</p>
  <div class="gf-detail">${g.time||g.badge?`<p class="gf-dnote">${g.badge?esc(g.badge[k])+'. ':''}${g.time?g.time.map(x=>esc(x[k])).join(' '):''}</p>`:''}
@@ -1859,25 +1867,16 @@ function renderGuide(){let box=el('guideBody');if(!box)return;let ds=el('guideDe
  nx=NM_FLOW.find(g=>!done[g.id]&&(g.lane==='both'||g.lane===role)),akad=gfAkadValue();
  let hero=nx?`<div class="gf-kick">${esc(L('Next step','Langkah seterusnya'))} · ${NM_FLOW.indexOf(nx)+1}</div><b class="gf-htitle">${esc(nx.t[k])}</b><p>${esc(gfWhen(nx.id).t)}</p><div class="gf-hbtns"><button type="button" class="gf-hgo" data-gnode="${nx.id}">${esc(L('Show me how','Tunjukkan caranya'))}</button><button type="button" class="gf-hdone" data-gstep="${nx.id}">✓ ${esc(L('Done','Selesai'))}</button></div>`
   :`<div class="gf-kick">${esc(L('All your steps are done','Semua langkah anda selesai'))}</div><b class="gf-htitle">${esc(L('Alhamdulillah, you are ready! 🎉','Alhamdulillah, anda sudah bersedia! 🎉'))}</b>`;
- let node=(g,short)=>{let i=NM_FLOW.indexOf(g),w=gfWhen(g.id),st=gfState(w,done[g.id]);return `<div class="gf-n gf-n-${g.lane}${done[g.id]?' done':''}${nx&&nx.id===g.id?' next':''}${gfPop===g.id?(done[g.id]?' pop':' unpop'):''}" data-gid="${g.id}" style="--d:${i}"><button type="button" class="gf-num" data-gstep="${g.id}" aria-label="${esc(L('Mark as done','Tandakan selesai'))}">${done[g.id]?'✓':i+1}</button><button type="button" class="gf-nt" data-gnode="${g.id}"><b>${esc(short&&NM_SHORT[g.id]?NM_SHORT[g.id][k]:g.t[k])}</b><small class="${st==='late'?'late':''}">${esc(w.t)}</small></button></div>`};
+ let node=(g,short)=>{let i=NM_FLOW.indexOf(g),w=gfWhen(g.id),st=gfState(w,done[g.id]);return `<div class="gf-n gf-n-${g.lane}${done[g.id]?' done':''}${nx&&nx.id===g.id?' next':''}${gfPop===g.id?(done[g.id]?' pop':' unpop'):''}" data-gid="${g.id}" style="--d:${i}"><button type="button" class="gf-num" data-gstep="${g.id}" aria-label="${esc(L('Mark as done','Tandakan selesai'))}">${done[g.id]?'✓':i+1}</button><button type="button" class="gf-nt" data-gnode="${g.id}"><b>${esc(short&&NM_SHORT[g.id]?NM_SHORT[g.id][k]:g.t[k])}</b><small class="${st==='late'?'late':''}">${esc(w.t)}</small><span class="gf-who gf-w-${g.lane}">${g.lane==='groom'?'🤵 ':g.lane==='bride'?'👰 ':'💞 '}${esc(gfWho(g.lane))}</span></button></div>`};
  let start=NM_FLOW.filter(g=>g.ph===0),gr=NM_FLOW.filter(g=>g.ph===1),br=NM_FLOW.filter(g=>g.ph===2),tog=NM_FLOW.filter(g=>g.ph>=3);
  box.innerHTML=`<section class="gf-hero">${hero}<div class="gf-hprog"><i><u style="width:${pct}%"></u></i><span>${esc(L(n+' of '+tot,n+' / '+tot))}</span></div></section>
  <div class="gf-setup"><div class="gf-srow"><span>${esc(L('I am the','Saya'))}</span><div class="gf-seg"><button type="button" class="${role==='groom'?'on':''}" data-grole="groom">${esc(L('Groom','Lelaki'))}</button><button type="button" class="${role==='bride'?'on':''}" data-grole="bride">${esc(L('Bride','Perempuan'))}</button></div></div><div class="gf-srow"><span>${esc(L('Akad date','Tarikh akad'))}</span><input class="gf-date" type="date" id="gfAkad" value="${esc(akad)}"></div>${akad?'':`<p class="g-note">${esc(L('Add your akad date to see the dates for each step.','Masukkan tarikh akad untuk lihat tarikh setiap langkah.'))}</p>`}</div>
- <div class="gf-tree${gfAnimIn?' anim':''}">
-  <div class="gf-trunk gf-top">${start.map(g=>node(g)).join('')}</div>
-  <div class="gf-split" aria-hidden="true"></div>
-  <div class="gf-branches">
-   <div class="gf-branch gf-b-groom${role==='groom'?' mine':''}"><i class="gf-fill"></i><div class="gf-bh">🤵 ${esc(L('Groom','Lelaki'))}</div>${gr.map(g=>node(g,1)).join('')}</div>
-   <div class="gf-branch gf-b-bride${role==='bride'?' mine':''}"><i class="gf-fill"></i><div class="gf-bh">👰 ${esc(L('Bride','Perempuan'))}</div>${br.map(g=>node(g,1)).join('')}</div>
-  </div>
-  <div class="gf-join" aria-hidden="true"></div>
-  <div class="gf-trunk gf-tog"><i class="gf-fill"></i><div class="gf-bh gf-bh-c">💍 ${esc(L('Together','Bersama'))}</div>${tog.map(g=>node(g)).join('')}</div>
- </div>
+ <div class="gf-tree${gfAnimIn?' anim':''}"><div class="gf-path"><i class="gf-fill"></i>${NM_FLOW.map(g=>node(g)).join('')}</div></div>
  <details class="gf-words"><summary>${esc(L('Words you will hear','Istilah yang anda akan dengar'))}</summary>${NM_WORDS.map(x=>`<p><b>${esc(x[0])}</b> · ${esc(x[k+1])}</p>`).join('')}</details>
  <p class="g-note gf-foot">${esc(L('A general guide. Rules, fees, forms and timing differ by state, so confirm with your Pejabat Agama Islam Daerah. Checked December 2026.','Panduan am. Peraturan, bayaran, borang dan tempoh berbeza mengikut negeri, jadi sahkan dengan Pejabat Agama Islam Daerah anda. Disemak Disember 2026.'))}</p>`;
  gfPop=null;gfAnimIn=false;requestAnimationFrame(()=>requestAnimationFrame(gfFillLines));
  let sh=el('gfSheet');if(sh&&sh.classList.contains('show'))gfSheetFill(sh.dataset.cur)}
-function gfFillLines(){document.querySelectorAll('#guideBody .gf-branch,#guideBody .gf-tog').forEach(c=>{let f=c.querySelector('.gf-fill'),ns=[...c.querySelectorAll('.gf-n')],h=0;if(!f)return;for(let n of ns){if(!n.classList.contains('done'))break;let r=n.querySelector('.gf-num').getBoundingClientRect();h=r.top+r.height/2-c.getBoundingClientRect().top}if(ns.length&&ns.every(n=>n.classList.contains('done')))h=c.offsetHeight;f.style.height=h+'px'})}
+function gfFillLines(){document.querySelectorAll('#guideBody .gf-path').forEach(c=>{let f=c.querySelector('.gf-fill'),ns=[...c.querySelectorAll('.gf-n')],h=0;if(!f)return;for(let n of ns){if(!n.classList.contains('done'))break;let r=n.querySelector('.gf-num').getBoundingClientRect();h=r.top+r.height/2-c.getBoundingClientRect().top}if(ns.length&&ns.every(n=>n.classList.contains('done')))h=c.offsetHeight;f.style.height=h+'px'})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-open-tool="guide"]')){gfAnimIn=true;renderGuide()}},true);
 document.addEventListener('click',e=>{let r=e.target.closest('[data-grole]');if(r){try{localStorage.setItem('nmGuideRole',r.dataset.grole)}catch(x){}renderGuide();return}
  let sh=el('gfSheet');if(sh&&(e.target===sh||e.target.closest('[data-gclose]'))){sh.classList.remove('show')}
