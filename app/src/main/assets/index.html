@@ -1875,7 +1875,7 @@ function renderGuide(){let box=el('guideBody');if(!box)return;let ds=el('guideDe
  <div class="gf-tree${gfAnimIn?' anim':''}"><div class="gf-path"><i class="gf-fill"></i>${NM_FLOW.map(g=>node(g)).join('')}</div></div>
  <details class="gf-words"><summary>${esc(L('Words you will hear','Istilah yang anda akan dengar'))}</summary>${NM_WORDS.map(x=>`<p><b>${esc(x[0])}</b> · ${esc(x[k+1])}</p>`).join('')}</details>
  <p class="g-note gf-foot">${esc(L('A general guide. Rules, fees, forms and timing differ by state, so confirm with your Pejabat Agama Islam Daerah. Checked December 2026.','Panduan am. Peraturan, bayaran, borang dan tempoh berbeza mengikut negeri, jadi sahkan dengan Pejabat Agama Islam Daerah anda. Disemak Disember 2026.'))}</p>`;
- gfPop=null;gfAnimIn=false;requestAnimationFrame(()=>requestAnimationFrame(gfFillLines));
+ gfPop=null;gfAnimIn=false;requestAnimationFrame(()=>requestAnimationFrame(gfFillLines));setTimeout(gfFillLines,1100);
  let sh=el('gfSheet');if(sh&&sh.classList.contains('show'))gfSheetFill(sh.dataset.cur)}
 function gfFillLines(){document.querySelectorAll('#guideBody .gf-path').forEach(c=>{let f=c.querySelector('.gf-fill'),ns=[...c.querySelectorAll('.gf-n')],h=0;if(!f)return;for(let n of ns){if(!n.classList.contains('done'))break;let r=n.querySelector('.gf-num').getBoundingClientRect();h=r.top+r.height/2-c.getBoundingClientRect().top}if(ns.length&&ns.every(n=>n.classList.contains('done')))h=c.offsetHeight;f.style.height=h+'px'})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-open-tool="guide"]')){gfAnimIn=true;renderGuide()}},true);
