@@ -1,6 +1,6 @@
 # NikahMate
 
-## Version 1.0.21
+## Version 1.0.22
 - The Nikah guide is now one numbered, interactive path of 19 steps that follows the SPPIM process (together, groom, bride, then the akad), with a who-does-it label on each step, a progress line that fills as you tick steps, and a slide-up details card.
 - Fixed: the Hantaran trays list had lost its styling in 1.0.20.
 - Wedding checklist removed from Toolkit (it is on the main page).
