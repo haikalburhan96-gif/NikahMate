@@ -1,5 +1,10 @@
 # NikahMate
 
+## Version 1.0.24
+- Animated digital e-Kad studio: a gallery of 12 designs (each with its own illustrations, fonts and opening animation), search and category filters, full-screen preview, style controls (colours, fonts, decorations, music, couple photo), and one shareable invitation link (`kad/`) with RSVP, Maps, WhatsApp, countdown and music.
+- Templates live in `app/src/main/assets/ekad/templates/<id>/` (template.js + template.css), run by `ekad/engine.js`. To add one, add a folder and its id to `TEMPLATE_IDS`.
+- The old picture e-Kad is kept under "Picture card".
+
 ## Version 1.0.23
 - The Nikah guide is now one numbered, interactive path of 19 steps that follows the SPPIM process (together, groom, bride, then the akad), with a who-does-it label on each step, a progress line that fills as you tick steps, and a slide-up details card.
 - Fixed: the Hantaran trays list had lost its styling in 1.0.20.
