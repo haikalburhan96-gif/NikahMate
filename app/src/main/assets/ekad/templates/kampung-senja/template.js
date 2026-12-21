@@ -56,7 +56,7 @@
       return x.filter(s => s.replace(/\s/g, '')).map(s => `<section class="ekb-sec">${s}</section>`).join('<div class="kp-div" data-r aria-hidden="true">❧</div>');
     },
     intro: [
-      { s: '.kp-svg', k: [{ opacity: 0, transform: 'scale(1.08)', filter: 'blur(6px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], at: 0, d: 2200, e: 'out' },
+      { s: '.kp-svg', k: [{ opacity: 0, transform: 'scale(1.08)' }, { opacity: 1, transform: 'none' }], at: 0, d: 2200, e: 'out' },
       { s: '.kp-glows', fx: 'fade', at: 1400, d: 1600 },
       { s: '.kp-in>*', k: [{ opacity: 0, transform: 'translateY(10px)', filter: 'blur(2px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], at: 700, d: 900, st: 170 },
       { s: '.kp-fx', fx: 'fade', at: 1800, d: 1500 }

@@ -1,3 +1,9 @@
+## NikahMate v1.0.27 🤍
+
+**Diperbaiki / Improved:** Halaman e-Kad kini ada dua pilihan di atas: e-Kad animasi atau Kad gambar. Kad gambar tidak lagi tersembunyi di bawah. / The e-Kad page now has two choices at the top: Animated e-Kad or Picture card. The picture card is no longer hidden at the bottom.
+
+**Dibaiki / Fixed:** Aplikasi Android tidak lagi tertutup selepas pratonton e-Kad. Jika Android perlu membebaskan memori, NikahMate dimuat semula ke skrin yang sama. / The Android app no longer closes after an e-Kad preview. If Android needs to free memory, NikahMate reloads to the same screen.
+
 ## NikahMate v1.0.26 🤍
 
 **Baharu / New:** Reka bentuk e-Kad baharu "Kampung Senja": lukisan cat air kampung waktu senja di bawah gerbang ukiran emas, dengan rumah kayu, pohon kelapa dan pasangan pengantin. Matahari dan pelita bercahaya, kelopak bunga berguguran, dan semua tulisan boleh diubah. Tiga warna tulisan: Hijau padi, Perang jati dan Mawar senja. / New e-Kad design "Kampung Senja": a watercolour painting of a kampung at sunset under a carved gold arch, with a wooden house, coconut palms and the bridal couple. The sun and lamps glow, petals drift down, and all the wording is editable. Three text colours: Padi green, Teak brown and Sunset rose.

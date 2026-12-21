@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import android.view.WindowInsets
 import android.widget.FrameLayout
 import android.webkit.JavascriptInterface
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
@@ -58,62 +59,7 @@ class MainActivity : Activity() {
             setBackgroundColor(Color.rgb(247, 246, 239))
         }
         rootView = root
-        webView = WebView(this)
-        webView.setBackgroundColor(Color.rgb(247, 246, 239))
-        webView.settings.javaScriptEnabled = true
-        webView.settings.domStorageEnabled = true
-        webView.settings.allowFileAccess = true
-        webView.settings.allowContentAccess = false
-        webView.webViewClient = object : WebViewClient() {
-            // Links from the e-Kad preview (Google Maps, Waze, WhatsApp, phone calls) open in
-            // their own apps instead of replacing NikahMate inside the WebView.
-            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
-                val uri = request?.url ?: return false
-                if (uri.scheme == "file" || uri.scheme == "about" || uri.scheme == "data" || uri.scheme == "blob") return false
-                return try {
-                    val intent = if (uri.scheme == "intent") Intent.parseUri(uri.toString(), Intent.URI_INTENT_SCHEME)
-                    else Intent(Intent.ACTION_VIEW, uri)
-                    intent.addCategory(Intent.CATEGORY_BROWSABLE)
-                    startActivity(intent)
-                    true
-                } catch (e: Exception) {
-                    Toast.makeText(this@MainActivity, "No app can open this link", Toast.LENGTH_SHORT).show()
-                    true
-                }
-            }
-
-            override fun onPageFinished(view: WebView?, url: String?) {
-                super.onPageFinished(view, url)
-                pageReady = true
-                deliverPendingSync()
-            }
-        }
-        webView.webChromeClient = object : WebChromeClient() {
-            // Lets <input type="file" accept="image/*"> open the gallery (used for hantaran tray photos).
-            // ACTION_GET_CONTENT needs no storage or camera permission.
-            override fun onShowFileChooser(
-                view: WebView?,
-                filePathCallback: ValueCallback<Array<Uri>>?,
-                fileChooserParams: FileChooserParams?
-            ): Boolean {
-                photoCallback?.onReceiveValue(null)
-                photoCallback = filePathCallback
-                return try {
-                    val pick = Intent(Intent.ACTION_GET_CONTENT).apply {
-                        addCategory(Intent.CATEGORY_OPENABLE)
-                        type = "image/*"
-                    }
-                    @Suppress("DEPRECATION")
-                    startActivityForResult(Intent.createChooser(pick, "Choose a photo"), REQUEST_PICK_PHOTO)
-                    true
-                } catch (e: Exception) {
-                    photoCallback = null
-                    Toast.makeText(this@MainActivity, "No photo picker available", Toast.LENGTH_LONG).show()
-                    false
-                }
-            }
-        }
-        webView.addJavascriptInterface(AndroidBridge(), "AndroidBridge")
+        webView = createWebView()
         root.addView(
             webView,
             FrameLayout.LayoutParams(
@@ -164,6 +110,91 @@ class MainActivity : Activity() {
         root.requestApplyInsets()
         webView.loadUrl("file:///android_asset/index.html")
         handleIncomingIntent(intent)
+    }
+
+    private fun createWebView(): WebView {
+        val webView = WebView(this)
+        webView.setBackgroundColor(Color.rgb(247, 246, 239))
+        webView.settings.javaScriptEnabled = true
+        webView.settings.domStorageEnabled = true
+        webView.settings.allowFileAccess = true
+        webView.settings.allowContentAccess = false
+        webView.webViewClient = object : WebViewClient() {
+            // Links from the e-Kad preview (Google Maps, Waze, WhatsApp, phone calls) open in
+            // their own apps instead of replacing NikahMate inside the WebView.
+            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
+                val uri = request?.url ?: return false
+                if (uri.scheme == "file" || uri.scheme == "about" || uri.scheme == "data" || uri.scheme == "blob") return false
+                return try {
+                    val intent = if (uri.scheme == "intent") Intent.parseUri(uri.toString(), Intent.URI_INTENT_SCHEME)
+                    else Intent(Intent.ACTION_VIEW, uri)
+                    intent.addCategory(Intent.CATEGORY_BROWSABLE)
+                    startActivity(intent)
+                    true
+                } catch (e: Exception) {
+                    Toast.makeText(this@MainActivity, "No app can open this link", Toast.LENGTH_SHORT).show()
+                    true
+                }
+            }
+
+            // If Android stops the page's renderer (usually to free memory while a heavy
+            // e-Kad preview is open), start a fresh page instead of letting the app close.
+            override fun onRenderProcessGone(view: WebView?, detail: RenderProcessGoneDetail?): Boolean {
+                if (view != null && view === this@MainActivity.webView) recoverWebView()
+                else view?.let { (it.parent as? ViewGroup)?.removeView(it); it.destroy() }
+                return true
+            }
+
+            override fun onPageFinished(view: WebView?, url: String?) {
+                super.onPageFinished(view, url)
+                pageReady = true
+                deliverPendingSync()
+            }
+        }
+        webView.webChromeClient = object : WebChromeClient() {
+            // Lets <input type="file" accept="image/*"> open the gallery (used for hantaran tray photos).
+            // ACTION_GET_CONTENT needs no storage or camera permission.
+            override fun onShowFileChooser(
+                view: WebView?,
+                filePathCallback: ValueCallback<Array<Uri>>?,
+                fileChooserParams: FileChooserParams?
+            ): Boolean {
+                photoCallback?.onReceiveValue(null)
+                photoCallback = filePathCallback
+                return try {
+                    val pick = Intent(Intent.ACTION_GET_CONTENT).apply {
+                        addCategory(Intent.CATEGORY_OPENABLE)
+                        type = "image/*"
+                    }
+                    @Suppress("DEPRECATION")
+                    startActivityForResult(Intent.createChooser(pick, "Choose a photo"), REQUEST_PICK_PHOTO)
+                    true
+                } catch (e: Exception) {
+                    photoCallback = null
+                    Toast.makeText(this@MainActivity, "No photo picker available", Toast.LENGTH_LONG).show()
+                    false
+                }
+            }
+        }
+        webView.addJavascriptInterface(AndroidBridge(), "AndroidBridge")
+        return webView
+    }
+
+    /** Replace a WebView whose renderer has gone, and reopen the screen the person was on. */
+    private fun recoverWebView() {
+        val old = webView
+        rootView.removeView(old)
+        old.destroy()
+        pageReady = false
+        webView = createWebView()
+        rootView.addView(
+            webView, 0,
+            FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        )
+        webView.loadUrl("file:///android_asset/index.html?recover=1")
     }
 
     override fun onNewIntent(intent: Intent) {
