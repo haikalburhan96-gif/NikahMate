@@ -431,66 +431,56 @@ html.pwa body{padding-top:env(safe-area-inset-top)}html.ios-hint body{padding-bo
 .prep-stats{margin:14px 0 18px}
 @media(max-width:360px){#weddingCountdown .keepsake-frame{padding:22px 12px 14px}#weddingCountdown .countdown-units{gap:4px}}
 </style><style id="guideFlowCss">
-.gf-hero{background:linear-gradient(145deg,#a23e5f,#c76a88);color:#fff;border-radius:20px;padding:16px;box-shadow:var(--shadow)}
-.gf-kick{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;opacity:.85}
-.gf-htitle{display:flex;align-items:center;gap:10px;margin:8px 0 4px}.gf-htitle b{font-size:19px;line-height:1.25}
-.gf-hic{flex:0 0 44px;height:44px;border-radius:14px;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font-size:24px}
-.gf-hero p{margin:0 0 8px;font-size:12.5px;line-height:1.5;opacity:.92}
-.gf-hwhen{display:inline-block;background:#ffffff26;border-radius:10px;padding:6px 10px;font-size:12.5px;font-weight:700}
-.gf-hbtns{display:flex;gap:8px;margin-top:12px}
-.gf-hbtns button{border:0;border-radius:30px;min-height:42px;padding:0 16px;font:inherit;font-size:13px;font-weight:800}
-.gf-hgo{flex:1;background:#fff;color:#a23e5f}.gf-hdone{background:#ffffff2e;color:#fff;border:1px solid #ffffff66!important}
-.gf-hprog{margin-top:14px;display:flex;flex-direction:column;gap:6px;font-size:11.5px;font-weight:700;opacity:.95}
-.gf-hprog i{display:block;height:6px;border-radius:9px;background:#ffffff40;overflow:hidden}.gf-hprog u{display:block;height:100%;background:#fff;border-radius:9px}
-.gf-setup{margin-top:12px;padding:10px 14px}
-.gf-srow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 0}.gf-srow+.gf-srow{border-top:1px solid var(--line)}
-.gf-srow>span{font-size:13px;font-weight:700}
-.gf-seg{display:flex;background:var(--green2);border-radius:30px;padding:3px}
-.gf-seg button{border:0;background:transparent;color:var(--green);font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:30px;min-height:36px}
-.gf-seg button.on{background:var(--green);color:#fff}
-.gf-date{max-width:170px;min-height:38px;padding:6px 10px}
-.gf-phase{margin-top:18px}
-.gf-phead{display:flex;align-items:center;gap:10px;margin:0 2px 8px}
-.gf-phead div{flex:1;min-width:0;display:flex;flex-direction:column}.gf-phead b{font-size:15.5px}.gf-phead small{font-size:11.5px;color:var(--muted);line-height:1.4}
-.gf-phead em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--muted)}
-.gf-pnum{flex:0 0 30px;height:30px;border-radius:10px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
-.gf-steps{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
-.gf-item+.gf-item{border-top:1px solid var(--line)}
-.gf-item.next{background:color-mix(in srgb,var(--green2) 55%,transparent)}
-.gf-row{display:flex;align-items:center;gap:4px;padding-left:10px}
-.gf-tick{flex:0 0 32px;height:32px;border-radius:50%;border:2px solid var(--green);background:transparent;color:var(--green);font:inherit;font-size:12px;font-weight:800;padding:0}
-.gf-item.done .gf-tick{background:var(--green);color:#fff}
-.gf-open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:12px 12px 12px 6px;min-height:64px}
-.gf-ic{flex:0 0 26px;font-size:22px;text-align:center}
-.gf-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;align-items:flex-start}
-.gf-main b{font-size:14px;line-height:1.3}
-.gf-item.done .gf-main b{text-decoration:line-through;opacity:.6}
-.gf-item.other .gf-ic,.gf-item.other .gf-main b{opacity:.6}
-.gf-w{font-size:11.5px;color:var(--muted);line-height:1.4}.gf-w.late{color:#c0392b;font-weight:700}
-.gf-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:1px}
-.gf-who,.gf-now,.gf-badge{font-size:10px;font-weight:800;padding:2px 8px;border-radius:30px;letter-spacing:.2px}
-.gf-who{background:var(--green2);color:var(--green)}.gf-who.gf-both{background:#f6ecd3;color:#85651f}.gf-who.me{background:var(--green);color:#fff}
-.gf-now{background:#e7f3e5;color:#2f7a35}
-.gf-badge{background:#fff1d6;color:#8a5a00}
-.gf-go{font-size:22px;color:var(--muted);transition:transform .2s}.gf-item.open .gf-go{transform:rotate(90deg)}
-.gf-detail{padding:2px 14px 14px 52px}
-.gf-detail h5{margin:12px 0 4px;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--green)}
-.gf-how,.gf-bring{margin:0;padding-left:18px;font-size:12.5px;line-height:1.55}.gf-how li,.gf-bring li{margin-bottom:4px}
-.gf-bring{list-style:'📄 ';}
-.gf-whenbox{background:var(--green2);border-radius:12px;padding:9px 11px;display:flex;flex-direction:column;gap:3px;font-size:12.5px}
-.gf-whenbox small{font-size:11.5px;color:var(--muted);line-height:1.45}
-.gf-tip{margin-top:12px;background:#fff7e6;border:1px solid #f0dfb5;border-radius:12px;padding:9px 11px;font-size:12px;line-height:1.5;color:#5d4a1e}.gf-tip p{margin:4px 0 0}
-.gf-words{margin-top:18px}.gf-words summary{font-weight:800;font-size:14px;cursor:pointer;padding:2px 0}
-.gf-word{display:flex;flex-direction:column;padding:8px 0;border-top:1px solid var(--line);font-size:12.5px;line-height:1.45}.gf-word:first-of-type{margin-top:8px}.gf-word span{color:var(--muted)}
-.gf-foot{margin:14px 4px 0}
+.gf-hero{background:linear-gradient(145deg,#a23e5f,#c76a88);color:#fff;border-radius:22px;padding:20px 20px 18px;margin-top:4px}
+.gf-kick{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;opacity:.8}
+.gf-htitle{display:block;font-size:20px;line-height:1.3;margin:6px 0 4px}
+.gf-hero p{margin:0;font-size:13px;opacity:.9}
+.gf-hbtns{display:flex;align-items:center;gap:18px;margin-top:16px}
+.gf-hgo{border:0;border-radius:30px;min-height:42px;padding:0 20px;font:inherit;font-size:13.5px;font-weight:800;background:#fff;color:#a23e5f}
+.gf-hdone{border:0;background:none;color:#fff;font:inherit;font-size:13.5px;font-weight:700;padding:10px 0;opacity:.9}
+.gf-hprog{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:11.5px;font-weight:700;opacity:.9}
+.gf-hprog i{flex:1;display:block;height:4px;border-radius:9px;background:#ffffff40;overflow:hidden}.gf-hprog u{display:block;height:100%;background:#fff}
+.gf-setup{margin:22px 2px 0}
+.gf-srow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0}
+.gf-srow>span{font-size:13.5px;color:var(--muted)}
+.gf-seg{display:flex;gap:4px}
+.gf-seg button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:30px;min-height:36px}
+.gf-seg button.on{background:var(--green2);color:var(--green)}
+.gf-date{border:0;background:transparent;color:var(--green);font:inherit;font-size:13.5px;font-weight:700;text-align:right;min-height:36px;padding:0}
+.gf-setup .g-note{margin-top:4px}
+.gf-phase{margin-top:34px}
+.gf-phead{display:flex;flex-direction:column;gap:2px;margin:0 2px 14px}
+.gf-phead small{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--green)}
+.gf-phead b{font-size:18px;line-height:1.3}
+.gf-line{list-style:none;margin:0;padding:0}
+.gf-item{display:flex;gap:14px;position:relative;padding-bottom:22px}
+.gf-item:not(:last-child)::before{content:'';position:absolute;left:14px;top:34px;bottom:4px;width:2px;background:var(--line)}
+.gf-item.done:not(:last-child)::before{background:var(--green);opacity:.35}
+.gf-tick{flex:0 0 30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg,transparent);color:var(--muted);font:inherit;font-size:12px;font-weight:700;padding:0;position:relative;z-index:1}
+.gf-item.next .gf-tick{border-color:var(--green);color:var(--green);border-width:2px}
+.gf-item.done .gf-tick{background:var(--green);border-color:var(--green);color:#fff}
+.gf-body{flex:1;min-width:0}
+.gf-open{display:flex;flex-direction:column;gap:3px;width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:4px 0 0}
+.gf-open b{font-size:15px;line-height:1.35;font-weight:700}
+.gf-open small{font-size:12.5px;color:var(--muted);line-height:1.4}.gf-open small.late{color:#c0392b;font-weight:700}
+.gf-item.next .gf-open b{color:var(--green)}
+.gf-item.done .gf-open b{color:var(--muted);font-weight:600}
+.gf-item.other .gf-open b{color:var(--muted);font-weight:600}
+.gf-detail{padding:6px 0 2px;font-size:13px;line-height:1.6}
+.gf-detail h5{margin:14px 0 4px;font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.gf-how,.gf-bring{margin:0;padding-left:18px}.gf-how li,.gf-bring li{margin-bottom:5px}
+.gf-dnote{margin:8px 0 0;color:var(--muted);font-size:12.5px;line-height:1.55}
+.gf-dact{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}
+.gf-link{border:0;background:none;color:var(--green);font:inherit;font-size:13.5px;font-weight:700;padding:8px 0}
+.gf-words{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.gf-words summary{font-weight:700;font-size:14.5px;cursor:pointer;color:var(--green)}
+.gf-words p{margin:12px 0 0;font-size:13px;line-height:1.55;color:var(--muted)}.gf-words p b{color:var(--text,inherit)}
+.gf-foot{margin:22px 2px 10px}
 [data-theme="dark"] .gf-hero{background:linear-gradient(145deg,#7c2b47,#a24b69)}
 [data-theme="dark"] .gf-hgo{color:#7c2b47}
-[data-theme="dark"] .gf-who.gf-both{background:#3b311c;color:#e3c98c}
-[data-theme="dark"] .gf-now{background:#1f3521;color:#9ad49e}
-[data-theme="dark"] .gf-badge{background:#3a2c12;color:#f0c879}
-[data-theme="dark"] .gf-tip{background:#33281a;border-color:#57452a;color:#ecd9b0}
-[data-theme="dark"] .gf-w.late{color:#ff8a7a}
+[data-theme="dark"] .gf-open small.late{color:#ff8a7a}
 </style>
+
 
 <style id="sideNavCss">
 /* v1.0.10: side panel menu instead of the bottom bar */
@@ -1801,22 +1791,22 @@ function gfWhen(id){let v=gfAkadValue(),a=/^\d{4}-\d{2}-\d{2}$/.test(v)?new Date
 function gfState(w,isDone){if(isDone||!w.e)return '';let t=new Date();t.setHours(0,0,0,0);if(t>w.e)return 'late';if(w.s&&t>=w.s)return 'now';return ''}
 function gfWho(lane,role){return lane==='both'?L('Both of you','Berdua'):lane===role?L('Your step','Langkah anda'):lane==='groom'?L('Groom’s step','Langkah lelaki'):L('Bride’s side','Pihak perempuan')}
 function gfDetail(g,done){let k=language==='ms'?1:0,w=gfWhen(g.id),list=(arr,ol)=>`<${ol?'ol':'ul'} class="gf-${ol?'how':'bring'}">${arr.map(x=>`<li>${esc(x[k])}</li>`).join('')}</${ol?'ol':'ul'}>`;
- return `<div class="gf-detail"><div class="gf-whenbox"><b>🗓️ ${esc(L('When','Bila'))}</b><span>${esc(w.t)}</span>${g.time?g.time.map(x=>`<small>${esc(x[k])}</small>`).join(''):''}</div>
+ return `<div class="gf-detail">${g.time||g.badge?`<p class="gf-dnote">${g.badge?esc(g.badge[k])+'. ':''}${g.time?g.time.map(x=>esc(x[k])).join(' '):''}</p>`:''}
  <h5>${esc(L('What to do','Apa perlu dibuat'))}</h5>${list(g.do,true)}
  ${g.bring?`<h5>${esc(L('Bring','Bawa'))}</h5>${list(g.bring)}`:''}
- ${g.tips?`<div class="gf-tip"><b>💡 ${esc(L('Good to know','Elok diketahui'))}</b>${g.tips.map(x=>`<p>${esc(x[k])}</p>`).join('')}</div>`:''}
- <div class="g-actions" style="margin-top:12px"><button type="button" class="g-btn${done[g.id]?' on':''}" data-gstep="${g.id}">${esc(done[g.id]?L('✓ Done','✓ Selesai'):L('Mark as done','Tandakan selesai'))}</button>${g.btn?`<button type="button" class="g-btn" data-open-tool="${g.btn[0]}">${esc(g.btn[k+1])}</button>`:''}</div></div>`}
-function renderGuide(){let box=el('guideBody');if(!box)return;let ds=el('guideDesc');if(ds)ds.textContent=L('Follow the steps in order. Tap a step to see exactly what to do.','Ikut langkah mengikut urutan. Tekan langkah untuk lihat apa perlu dibuat.');
+ ${g.tips?`<h5>${esc(L('Good to know','Elok diketahui'))}</h5>${g.tips.map(x=>`<p class="gf-dnote">${esc(x[k])}</p>`).join('')}`:''}
+ <div class="gf-dact"><button type="button" class="gf-link" data-gstep="${g.id}">${esc(done[g.id]?L('Mark as not done','Tanda belum selesai'):L('✓ Mark as done','✓ Tandakan selesai'))}</button>${g.btn?`<button type="button" class="gf-link" data-open-tool="${g.btn[0]}">${esc(g.btn[k+1])} ›</button>`:''}</div></div>`}
+function renderGuide(){let box=el('guideBody');if(!box)return;let ds=el('guideDesc');if(ds)ds.textContent=L('Follow the steps in order. Tap a step to see what to do.','Ikut langkah mengikut urutan. Tekan langkah untuk lihat apa perlu dibuat.');
  let role=guideRole(),done=guideDone(),n=NM_FLOW.filter(g=>done[g.id]).length,tot=NM_FLOW.length,pct=Math.round(n/tot*100),k=language==='ms'?1:0,
  nx=NM_FLOW.find(g=>!done[g.id]&&(g.lane==='both'||g.lane===role)),ni=nx?NM_FLOW.indexOf(nx):-1,akad=gfAkadValue();
- let hero=nx?`<div class="gf-kick">${esc(L('Your next step','Langkah seterusnya'))} · ${esc(L('Step '+(ni+1)+' of '+tot,'Langkah '+(ni+1)+' daripada '+tot))}</div><div class="gf-htitle"><span class="gf-hic">${nx.ic}</span><b>${esc(nx.t[k])}</b></div><p>${esc(nx.s[k])}</p><div class="gf-hwhen">🗓️ ${esc(gfWhen(nx.id).t)}</div><div class="gf-hbtns"><button type="button" class="gf-hgo" data-gshow="${nx.id}">${esc(L('Show me how','Tunjukkan caranya'))}</button><button type="button" class="gf-hdone" data-gstep="${nx.id}">✓ ${esc(L('Done','Selesai'))}</button></div>`
-  :`<div class="gf-kick">${esc(L('All your steps are done','Semua langkah anda selesai'))}</div><div class="gf-htitle"><span class="gf-hic">🎉</span><b>${esc(L('Alhamdulillah, you are ready!','Alhamdulillah, anda sudah bersedia!'))}</b></div>`;
- box.innerHTML=`<section class="gf-hero">${hero}<div class="gf-hprog"><span>${esc(L(n+' of '+tot+' steps done',n+' daripada '+tot+' langkah selesai'))}</span><i><u style="width:${pct}%"></u></i></div></section>
- <section class="panel gf-setup"><div class="gf-srow"><span>${esc(L('I am the','Saya'))}</span><div class="gf-seg"><button type="button" class="${role==='groom'?'on':''}" data-grole="groom">🤵 ${esc(L('Groom','Lelaki'))}</button><button type="button" class="${role==='bride'?'on':''}" data-grole="bride">👰 ${esc(L('Bride','Perempuan'))}</button></div></div><div class="gf-srow"><span>${esc(L('Akad date','Tarikh akad'))}</span><input class="input gf-date" type="date" id="gfAkad" value="${esc(akad)}"></div>${akad?'':`<p class="g-note" style="margin-top:8px">${esc(L('Add your akad date and each step will show the dates to do it.','Masukkan tarikh akad dan setiap langkah akan menunjukkan tarikhnya.'))}</p>`}</section>
- ${NM_PHASES.map((p,pi)=>{let steps=NM_FLOW.filter(g=>g.ph===pi),pd=steps.filter(g=>done[g.id]).length;return `<section class="gf-phase"><div class="gf-phead"><span class="gf-pnum${pd===steps.length?' full':''}">${pd===steps.length?'✓':pi+1}</span><div><b>${esc(p[0][k])}</b><small>${esc(p[1][k])}</small></div><em>${pd}/${steps.length}</em></div><div class="gf-steps">${steps.map(g=>{let i=NM_FLOW.indexOf(g),w=gfWhen(g.id),st=gfState(w,done[g.id]),mine=g.lane==='both'||g.lane===role,open=gfOpenId===g.id;
-  return `<div class="gf-item${done[g.id]?' done':''}${mine?'':' other'}${open?' open':''}${nx&&nx.id===g.id?' next':''}" id="gf-${g.id}"><div class="gf-row"><button type="button" class="gf-tick" data-gstep="${g.id}" aria-label="${esc(L('Mark as done','Tandakan selesai'))}">${done[g.id]?'✓':i+1}</button><button type="button" class="gf-open" data-gnode="${g.id}" aria-expanded="${open}"><span class="gf-ic">${g.ic}</span><span class="gf-main"><b>${esc(g.t[k])}</b><small class="gf-w ${st}">${st==='late'?'⚠️ ':''}${esc(w.t)}</small><span class="gf-tags"><span class="gf-who gf-${g.lane}${g.lane===role?' me':''}">${esc(gfWho(g.lane,role))}</span>${st==='now'?`<span class="gf-now">${esc(L('Do it now','Buat sekarang'))}</span>`:''}${g.badge?`<span class="gf-badge">${esc(g.badge[k])}</span>`:''}</span></span><span class="gf-go" aria-hidden="true">›</span></button></div>${open?gfDetail(g,done):''}</div>`}).join('')}</div></section>`}).join('')}
- <details class="panel gf-words"><summary>📖 ${esc(L('Words you will hear','Istilah yang anda akan dengar'))}</summary>${NM_WORDS.map(x=>`<div class="gf-word"><b>${esc(x[0])}</b><span>${esc(x[k+1])}</span></div>`).join('')}</details>
- <p class="g-note gf-foot">${esc(L('A general guide. Rules, fees, forms and timing differ by state, so confirm with your Pejabat Agama Islam Daerah. Based on the Penang and Kelantan religious departments, the Ministry of Health HIV form and other public guides, checked December 2026.','Panduan am. Peraturan, bayaran, borang dan tempoh berbeza mengikut negeri, jadi sahkan dengan Pejabat Agama Islam Daerah anda. Berdasarkan jabatan agama Pulau Pinang dan Kelantan, borang HIV Kementerian Kesihatan dan panduan awam lain, disemak Disember 2026.'))}</p>`}
+ let hero=nx?`<div class="gf-kick">${esc(L('Next step','Langkah seterusnya'))}</div><b class="gf-htitle">${esc(nx.t[k])}</b><p>${esc(gfWhen(nx.id).t)}</p><div class="gf-hbtns"><button type="button" class="gf-hgo" data-gshow="${nx.id}">${esc(L('Show me how','Tunjukkan caranya'))}</button><button type="button" class="gf-hdone" data-gstep="${nx.id}">✓ ${esc(L('Done','Selesai'))}</button></div>`
+  :`<div class="gf-kick">${esc(L('All your steps are done','Semua langkah anda selesai'))}</div><b class="gf-htitle">${esc(L('Alhamdulillah, you are ready! 🎉','Alhamdulillah, anda sudah bersedia! 🎉'))}</b>`;
+ box.innerHTML=`<section class="gf-hero">${hero}<div class="gf-hprog"><i><u style="width:${pct}%"></u></i><span>${esc(L(n+' of '+tot,n+' / '+tot))}</span></div></section>
+ <div class="gf-setup"><div class="gf-srow"><span>${esc(L('I am the','Saya'))}</span><div class="gf-seg"><button type="button" class="${role==='groom'?'on':''}" data-grole="groom">${esc(L('Groom','Lelaki'))}</button><button type="button" class="${role==='bride'?'on':''}" data-grole="bride">${esc(L('Bride','Perempuan'))}</button></div></div><div class="gf-srow"><span>${esc(L('Akad date','Tarikh akad'))}</span><input class="gf-date" type="date" id="gfAkad" value="${esc(akad)}"></div>${akad?'':`<p class="g-note">${esc(L('Add your akad date to see the dates for each step.','Masukkan tarikh akad untuk lihat tarikh setiap langkah.'))}</p>`}</div>
+ ${NM_PHASES.map((p,pi)=>{let steps=NM_FLOW.filter(g=>g.ph===pi),pd=steps.filter(g=>done[g.id]).length;return `<section class="gf-phase"><div class="gf-phead"><small>${esc(L('Stage '+(pi+1),'Peringkat '+(pi+1)))}${pd===steps.length?' · ✓':''}</small><b>${esc(p[0][k])}</b></div><ol class="gf-line">${steps.map(g=>{let i=NM_FLOW.indexOf(g),w=gfWhen(g.id),st=gfState(w,done[g.id]),mine=g.lane==='both'||g.lane===role,open=gfOpenId===g.id;
+  return `<li class="gf-item${done[g.id]?' done':''}${mine?'':' other'}${open?' open':''}${nx&&nx.id===g.id?' next':''}" id="gf-${g.id}"><button type="button" class="gf-tick" data-gstep="${g.id}" aria-label="${esc(L('Mark as done','Tandakan selesai'))}">${done[g.id]?'✓':i+1}</button><div class="gf-body"><button type="button" class="gf-open" data-gnode="${g.id}" aria-expanded="${open}"><b>${esc(g.t[k])}</b><small class="${st==='late'?'late':''}">${st==='late'?'⚠️ ':''}${esc(w.t)}</small></button>${open?gfDetail(g,done):''}</div></li>`}).join('')}</ol></section>`}).join('')}
+ <details class="gf-words"><summary>${esc(L('Words you will hear','Istilah yang anda akan dengar'))}</summary>${NM_WORDS.map(x=>`<p><b>${esc(x[0])}</b> · ${esc(x[k+1])}</p>`).join('')}</details>
+ <p class="g-note gf-foot">${esc(L('A general guide. Rules, fees, forms and timing differ by state, so confirm with your Pejabat Agama Islam Daerah. Checked December 2026.','Panduan am. Peraturan, bayaran, borang dan tempoh berbeza mengikut negeri, jadi sahkan dengan Pejabat Agama Islam Daerah anda. Disemak Disember 2026.'))}</p>`}
 document.addEventListener('click',e=>{let r=e.target.closest('[data-grole]');if(r){try{localStorage.setItem('nmGuideRole',r.dataset.grole)}catch(x){}renderGuide();return}
  let b=e.target.closest('[data-gstep]');if(b){let d=guideDone(),id=b.dataset.gstep;d[id]=!d[id];try{localStorage.setItem('nmGuide',JSON.stringify(d))}catch(x){}if(d[id]&&gfOpenId===id&&!b.closest('.gf-detail'))gfOpenId=null;renderGuide();return}
  let sh=e.target.closest('[data-gshow]');if(sh){gfOpenId=sh.dataset.gshow;renderGuide();let it=el('gf-'+gfOpenId);if(it)it.scrollIntoView({behavior:'smooth',block:'start'});return}
