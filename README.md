@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.17
+- First launch: a welcome popup asks for the wedding date (with an English / Bahasa Melayu switch), then a short app tour highlights the countdown, the checklist, the ☰ menu and each section. Both can be skipped. People who already set a date don't see it. Settings > About has "Show app tour again", and Reset all data shows the welcome again.
+
 ## Version 1.0.16
 - New "Share NikahMate" button at the bottom of the side panel (☰). It opens the phone's share sheet (WhatsApp, Telegram and others) with a short message and the web app link. Where sharing isn't available, the message is copied instead.
 
