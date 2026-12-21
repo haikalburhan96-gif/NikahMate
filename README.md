@@ -1,5 +1,9 @@
 # NikahMate
 
+## Version 1.0.20
+- The Nikah guide is redesigned to be easier to follow: a "Your next step" card, 4 stages, real dates on each step from the akad date, steps open in place, and a list of terms explained.
+- The wedding countdown card has more space inside and around it.
+
 ## Version 1.0.19
 - The app icon and NikahMate logo are now blush pink to match the theme.
 

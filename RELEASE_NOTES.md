@@ -1,4 +1,8 @@
-## NikahMate v1.0.19 🤍
+## NikahMate v1.0.20 🤍
+
+**Baharu / New:** Panduan nikah direka semula supaya lebih mudah diikuti: kad "Langkah seterusnya" di atas, langkah dibahagikan kepada 4 peringkat, tarikh sebenar bagi setiap langkah berdasarkan tarikh akad anda, dan senarai istilah. / The Nikah guide is redesigned to be easier to follow: a "Your next step" card at the top, steps split into 4 stages, real dates on every step based on your akad date, and a list of terms explained.
+
+**Diperbaiki / Improved:** Kad kiraan detik perkahwinan kini lebih lapang. / The wedding countdown card now has more breathing room.
 
 **Baharu / New:** Ikon aplikasi dan logo NikahMate kini berwarna merah jambu, sepadan dengan tema baharu. / The app icon and NikahMate logo are now pink to match the new theme.
 
