@@ -1,5 +1,8 @@
 # NikahMate
 
+## Version 1.0.16
+- New "Share NikahMate" button at the bottom of the side panel (☰). It opens the phone's share sheet (WhatsApp, Telegram and others) with a short message and links to the web app and the latest Android release. Where sharing isn't available, the message is copied instead.
+
 ## Version 1.0.15
 - Web app (iPhone and Android browsers): back no longer leaves the app after one step. The app now adds one history entry for each back step while you tap, because browsers skip entries added without a tap.
 - Releases: a tag starting with a capital V (for example V1.0.15) now also builds the signed APK.
